@@ -5,6 +5,303 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.579189,
+         51.938024
+        ],
+        [
+         4.579369,
+         51.937871
+        ],
+        [
+         4.579369,
+         51.937856
+        ],
+        [
+         4.579427,
+         51.937822
+        ],
+        [
+         4.579673,
+         51.937623
+        ],
+        [
+         4.579687,
+         51.937599
+        ],
+        [
+         4.579369,
+         51.937856
+        ],
+        [
+         4.579189,
+         51.938024
+        ],
+        [
+         4.579458,
+         51.938139
+        ],
+        [
+         4.57947,
+         51.938128
+        ],
+        [
+         4.579447,
+         51.938106
+        ],
+        [
+         4.579932,
+         51.937731
+        ],
+        [
+         4.579447,
+         51.938106
+        ],
+        [
+         4.57947,
+         51.938128
+        ],
+        [
+         4.579458,
+         51.938139
+        ],
+        [
+         4.579231,
+         51.938042
+        ],
+        [
+         4.579189,
+         51.938024
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579935,
+        51.937765
+       ],
+       [
+        4.579241,
+        51.938311
+       ],
+       [
+        4.578998,
+        51.938238
+       ],
+       [
+        4.579231,
+        51.938042
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579231,
+        51.938042
+       ],
+       [
+        4.579723,
+        51.937628
+       ]
+      ]
+     }
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-31457",
+    "datum": "2026-11-30",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunningvoor het aanbrengen van een kabel of leiding nabij Capelseweg in Capelle aan den IJssel",
+    "locatie": "Capelseweg 15, 2907XA Capelle aan den IJssel",
+    "toelichting": "Aanvraag vergunningvoor het aanbrengen van een kabel of leiding nabij Capelseweg in Capelle aan den IJssel",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-31457.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 77.3,
+    "eerst_gezien": "2026-11-30",
+    "vorm_type": "vlak+lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.562508,
+         51.954099
+        ],
+        [
+         4.562535,
+         51.954136
+        ],
+        [
+         4.562596,
+         51.95415
+        ],
+        [
+         4.562487,
+         51.954406
+        ],
+        [
+         4.562656,
+         51.954433
+        ],
+        [
+         4.562576,
+         51.954631
+        ],
+        [
+         4.562656,
+         51.954433
+        ],
+        [
+         4.562487,
+         51.954406
+        ],
+        [
+         4.5625,
+         51.954375
+        ],
+        [
+         4.562596,
+         51.95415
+        ],
+        [
+         4.562596,
+         51.95415
+        ],
+        [
+         4.562536,
+         51.954136
+        ],
+        [
+         4.562509,
+         51.954099
+        ],
+        [
+         4.562632,
+         51.9538
+        ],
+        [
+         4.562317,
+         51.953754
+        ],
+        [
+         4.562632,
+         51.9538
+        ],
+        [
+         4.562508,
+         51.954099
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.562319,
+        51.95377
+       ],
+       [
+        4.562575,
+        51.953806
+       ],
+       [
+        4.56246,
+        51.954096
+       ],
+       [
+        4.562568,
+        51.954157
+       ],
+       [
+        4.562473,
+        51.954368
+       ],
+       [
+        4.5625,
+        51.954375
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.5625,
+        51.954375
+       ],
+       [
+        4.562655,
+        51.954418
+       ],
+       [
+        4.562649,
+        51.954432
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.562649,
+        51.954432
+       ],
+       [
+        4.562547,
+        51.954655
+       ]
+      ]
+     }
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-31483",
+    "datum": "2026-11-30",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het aanbrengen van een kabel of leiding nabij Capelseweg 400 in Rotterdam",
+    "locatie": "Capelseweg 400, 3068AX Rotterdam",
+    "toelichting": "Aanvraag vergunning voor het aanbrengen van een kabel of leiding nabij Capelseweg 400 in Rotterdam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-31483.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-11-30",
+    "vorm_type": "vlak+lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "MultiLineString",
     "coordinates": [
      [
