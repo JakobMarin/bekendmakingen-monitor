@@ -5,6 +5,238 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.940459,
+       51.837131
+      ],
+      [
+       4.945413,
+       51.835082
+      ],
+      [
+       4.942443,
+       51.827251
+      ],
+      [
+       4.93605,
+       51.828305
+      ],
+      [
+       4.931115,
+       51.828556
+      ],
+      [
+       4.927056,
+       51.828271
+      ],
+      [
+       4.925072,
+       51.83788
+      ],
+      [
+       4.934792,
+       51.838008
+      ],
+      [
+       4.940459,
+       51.837131
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-557872",
+    "datum": "2026-12-01",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Gorinchem",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag vergunning voor het aanbrengen van een damwandconstructie aan Avelingen west te Gorinchem",
+    "locatie": "Avelingen West Gorinchem",
+    "toelichting": "Aanvraag vergunning voor het aanbrengen van een damwandconstructie aan Avelingen west te Gorinchem",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-557872.html",
+    "uitgever": "Gorinchem",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 41.8,
+    "eerst_gezien": "2026-12-01",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.315369,
+       52.052549
+      ],
+      [
+       4.313681,
+       52.052453
+      ],
+      [
+       4.313151,
+       52.05286
+      ],
+      [
+       4.312982,
+       52.053734
+      ],
+      [
+       4.314115,
+       52.054045
+      ],
+      [
+       4.315296,
+       52.053512
+      ],
+      [
+       4.315369,
+       52.052549
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-558366",
+    "datum": "2026-12-01",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Hof van Cato te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Hof van Cato te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558366.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-01",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.347777,
+       52.014295
+      ],
+      [
+       4.346672,
+       52.010566
+      ],
+      [
+       4.343802,
+       52.013517
+      ],
+      [
+       4.347777,
+       52.014295
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-558596",
+    "datum": "2026-12-01",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Delft",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Hof van Delft te Delft",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Hof van Delft te Delft",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558596.html",
+    "uitgever": "Delft",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-01",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.174421,
+       52.110795
+      ],
+      [
+       5.174535,
+       52.110929
+      ],
+      [
+       5.175217,
+       52.110716
+      ],
+      [
+       5.175092,
+       52.110545
+      ],
+      [
+       5.174978,
+       52.110578
+      ],
+      [
+       5.175075,
+       52.110709
+      ],
+      [
+       5.174573,
+       52.110872
+      ],
+      [
+       5.174486,
+       52.110755
+      ],
+      [
+       5.174421,
+       52.110795
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-559032",
+    "datum": "2026-12-01",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad De Bilt",
+    "type": "andere melding",
+    "titel": "Kennisgeving melding milieubelastende activiteit -Henri Dunantplein 4 3731CL De Bilt",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit -Henri Dunantplein 4 3731CL De Bilt",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559032.html",
+    "uitgever": "De Bilt",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 86.3,
+    "eerst_gezien": "2026-12-01",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "GeometryCollection",
     "geometries": [
      {
