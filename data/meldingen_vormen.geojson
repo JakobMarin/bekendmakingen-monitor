@@ -5,6 +5,561 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.827261,
+       51.272419
+      ],
+      [
+       3.829426,
+       51.272479
+      ],
+      [
+       3.829602,
+       51.293862
+      ],
+      [
+       3.827289,
+       51.293876
+      ],
+      [
+       3.827261,
+       51.272419
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-559078",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Terneuzen",
+    "type": "omgevingsvergunning",
+    "titel": "Ingekomen aanvraag - tracé van de Westelijke Kanaalweg, Baljuwlaan, Groenoord, Bosjesweg, Visartstraat, Canisvlietstraat, Stroodorpe, Leidinglaan, Eilandlandstraat (en gedeelte rotonde) in Sluiskil",
+    "locatie": "tracé van de Westelijke Kanaalweg, Baljuwlaan, Groenoord, Bosjesweg, Visartstraat, Canisvlietstraat, Stroodorpe, Leidinglaan, Eilandlandstraat (en gedeelte rotonde) in Sluiskil",
+    "toelichting": "tracé van de Westelijke Kanaalweg, Baljuwlaan, Groenoord, Bosjesweg, Visartstraat, Canisvlietstraat, Stroodorpe, Leidinglaan, Eilandlandstraat (en gedeelte rotonde) in Sluiskil",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559078.html",
+    "uitgever": "Terneuzen",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.591495,
+      51.870385
+     ],
+     [
+      4.592404,
+      51.87067
+     ],
+     [
+      4.596077,
+      51.870767
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-561210",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Ridderkerk",
+    "type": "andere melding",
+    "titel": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM KRUISING REMBRANDTWEG EN FRANS HALSSTRAAT 0 TE RIDDERKERK",
+    "locatie": "Rembrandtweg, Ridderkerk",
+    "toelichting": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM KRUISING REMBRANDTWEG EN FRANS HALSSTRAAT 0 TE RIDDERKERK",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-561210.html",
+    "uitgever": "Ridderkerk",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 40.5,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       4.599086,
+       51.94764
+      ],
+      [
+       4.60096,
+       51.948623
+      ]
+     ],
+     [
+      [
+       4.570206,
+       51.932063
+      ],
+      [
+       4.569987,
+       51.932071
+      ],
+      [
+       4.5716,
+       51.932954
+      ],
+      [
+       4.571597,
+       51.933116
+      ]
+     ],
+     [
+      [
+       4.571597,
+       51.933116
+      ],
+      [
+       4.572118,
+       51.933281
+      ]
+     ],
+     [
+      [
+       4.572118,
+       51.933281
+      ],
+      [
+       4.572665,
+       51.933545
+      ]
+     ],
+     [
+      [
+       4.572665,
+       51.933545
+      ],
+      [
+       4.598792,
+       51.947854
+      ]
+     ],
+     [
+      [
+       4.572043,
+       51.93337
+      ],
+      [
+       4.572665,
+       51.933545
+      ]
+     ],
+     [
+      [
+       4.56951,
+       51.931951
+      ],
+      [
+       4.569728,
+       51.931934
+      ]
+     ],
+     [
+      [
+       4.565069,
+       51.929106
+      ],
+      [
+       4.566077,
+       51.929608
+      ],
+      [
+       4.566416,
+       51.930158
+      ],
+      [
+       4.569413,
+       51.931689
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-561226",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Capelle aan den IJssel",
+    "type": "andere melding",
+    "titel": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM BERMWEG TER HOOGTE VAN NUMMERS 128-312 TE CAPELLE AAN DEN IJSSEL",
+    "locatie": "Bermweg, Capelle aan den IJssel",
+    "toelichting": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM BERMWEG TER HOOGTE VAN NUMMERS 128-312 TE CAPELLE AAN DEN IJSSEL",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-561226.html",
+    "uitgever": "Capelle aan den IJssel",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.294977,
+       52.068616
+      ],
+      [
+       4.29366,
+       52.068111
+      ],
+      [
+       4.292643,
+       52.068255
+      ],
+      [
+       4.292617,
+       52.068127
+      ],
+      [
+       4.292421,
+       52.068159
+      ],
+      [
+       4.292447,
+       52.068271
+      ],
+      [
+       4.291795,
+       52.068367
+      ],
+      [
+       4.291769,
+       52.068239
+      ],
+      [
+       4.291547,
+       52.068311
+      ],
+      [
+       4.291534,
+       52.068424
+      ],
+      [
+       4.290908,
+       52.068415
+      ],
+      [
+       4.290895,
+       52.068303
+      ],
+      [
+       4.290621,
+       52.068383
+      ],
+      [
+       4.2871,
+       52.06739
+      ],
+      [
+       4.286695,
+       52.067526
+      ],
+      [
+       4.286735,
+       52.067646
+      ],
+      [
+       4.286891,
+       52.067582
+      ],
+      [
+       4.289682,
+       52.068632
+      ],
+      [
+       4.288926,
+       52.068912
+      ],
+      [
+       4.289147,
+       52.069081
+      ],
+      [
+       4.289786,
+       52.068832
+      ],
+      [
+       4.290086,
+       52.068864
+      ],
+      [
+       4.290908,
+       52.069137
+      ],
+      [
+       4.291117,
+       52.068896
+      ],
+      [
+       4.290869,
+       52.068824
+      ],
+      [
+       4.290856,
+       52.068664
+      ],
+      [
+       4.292395,
+       52.068464
+      ],
+      [
+       4.292512,
+       52.068592
+      ],
+      [
+       4.292708,
+       52.068448
+      ],
+      [
+       4.293438,
+       52.068351
+      ],
+      [
+       4.293934,
+       52.068504
+      ],
+      [
+       4.294769,
+       52.068792
+      ],
+      [
+       4.294977,
+       52.068616
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-562943",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), tramlijn 6a, langs de Paul Krugerlaan te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), tramlijn 6a, langs de Paul Krugerlaan te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562943.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.704382,
+       52.004974
+      ],
+      [
+       4.707745,
+       52.004784
+      ],
+      [
+       4.704379,
+       52.004977
+      ],
+      [
+       4.704382,
+       52.004974
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-563382",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Gouda",
+    "type": "omgevingsvergunning",
+    "titel": "Besluit reguliere omgevingsvergunning Bosweg 1 in Gouda",
+    "locatie": "Bosweg 1 in Gouda",
+    "toelichting": "Besluit reguliere omgevingsvergunning Bosweg 1 in Gouda",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-563382.html",
+    "uitgever": "Gouda",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 58.6,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.284975,
+       52.081045
+      ],
+      [
+       4.285002,
+       52.080984
+      ],
+      [
+       4.284969,
+       52.081044
+      ],
+      [
+       4.284975,
+       52.081045
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-563684",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, in de openbare ruimte, ter hoogte van Laan van Meerdervoort 189",
+    "locatie": "in de openbare ruimte, ter hoogte van Laan van Meerdervoort 189",
+    "toelichting": "Aangevraagd, in de openbare ruimte, ter hoogte van Laan van Meerdervoort 189",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-563684.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 50.1,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.76485,
+       51.829565
+      ],
+      [
+       4.764758,
+       51.829172
+      ],
+      [
+       4.756534,
+       51.829974
+      ],
+      [
+       4.755508,
+       51.830134
+      ],
+      [
+       4.750423,
+       51.831224
+      ],
+      [
+       4.750028,
+       51.8316
+      ],
+      [
+       4.750809,
+       51.833204
+      ],
+      [
+       4.751612,
+       51.83333
+      ],
+      [
+       4.751666,
+       51.832967
+      ],
+      [
+       4.750855,
+       51.83171
+      ],
+      [
+       4.754867,
+       51.830629
+      ],
+      [
+       4.756112,
+       51.8305
+      ],
+      [
+       4.758119,
+       51.83335
+      ],
+      [
+       4.759073,
+       51.833143
+      ],
+      [
+       4.757332,
+       51.83037
+      ],
+      [
+       4.76485,
+       51.829565
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-31930",
+    "datum": "2026-12-03",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Waterschap Rivierenland",
+    "type": "andere beschikking",
+    "titel": "Waterschap Rivierenland - aanvraag omgevingsvergunning voor het uitvoeren van leidingwerkzaamheden ten behoeve van rioolvervanging ter plaatse van Leeghwaterstraat te Sliedrecht",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "aanvraag omgevingsvergunning voor het uitvoeren van leidingwerkzaamheden ten behoeve van rioolvervanging ter plaatse van Leeghwaterstraat te Sliedrecht",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-31930.html",
+    "uitgever": "Waterschap Rivierenland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-04",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "GeometryCollection",
     "geometries": [
      {
