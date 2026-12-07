@@ -103,6 +103,14 @@ Lukt de API niet, dan valt de site terug op `data/meldingen.geojson`.
   (tegels in EPSG:3857, PNG, CC0). De percelen zijn pas zichtbaar vanaf zoomniveau 17;
   is de laag aan terwijl je verder uitgezoomd bent, dan verschijnt een korte hint. De keuze
   blijft bewaard in deze browser.
+- **Zoeken** op de kaart (linksboven, onder de zoomknoppen): typ een adres of een
+  publicatienummer (bijv. `gmb-2026-123456`, ook zonder prefix en zonder hoofdletters).
+  Tijdens typen verschijnen suggesties: eerst meldingen uit de geladen data (kenmerk of
+  deel van de titel), daarna adressen van de [PDOK Locatieserver](https://api.pdok.nl/bzk/locatieserver/search/v3_1/suggest).
+  Een melding opent zoals via `#kaart/<kenmerk>` (zoom, popup, vorm). Een adres zoomt naar
+  zoomniveau 17 met een tijdelijke pin; daaronder staat een lijst meldingen binnen 250 m,
+  klikbaar. Ontbreekt een publicatienummer in de data: *Niet gevonden binnen de meldingen
+  nabij het net.*
 - **Hoog-meldingen als vorm**: heeft de publicatie in de metadata een vlak of lijn
   (gebiedsmarkering), dan tekent de kaart die vorm in de klassekleur (rood, deels
   doorzichtig) in plaats van een stip, met dezelfde popup en hetzelfde detailpaneel.

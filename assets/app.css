@@ -290,3 +290,156 @@ footer.bron a { color: var(--link); }
 .basiskaart-luchtfoto .cluster-icon {
   box-shadow: 0 0 0 1px rgba(0,0,0,0.45), 0 1px 4px rgba(0,0,0,0.45);
 }
+
+/* --- zoekvenster (adres + publicatienummer) --- */
+.kaart-zoek-ctrl {
+  margin: 10px 0 0 10px !important;
+  width: 300px;
+  max-width: calc(100vw - 20px);
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  clear: both;
+}
+.kaart-zoek {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.18);
+  padding: 0.45rem 0.5rem 0.4rem;
+  font-size: 0.82rem;
+  color: var(--ink);
+}
+.kaart-zoek-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  margin: 0 0 0.25rem;
+}
+.kaart-zoek-rij { display: flex; gap: 0.3rem; align-items: stretch; }
+#kaart-zoek-in {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 0.86rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.38rem 0.5rem;
+  color: var(--ink);
+  background: #fff;
+}
+#kaart-zoek-in:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.kaart-zoek-btn {
+  appearance: none;
+  border: 0;
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 650;
+  padding: 0.38rem 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.kaart-zoek-btn:hover { background: #24365d; }
+#kaart-zoek-lijst {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  max-height: min(40vh, 280px);
+  overflow: auto;
+  border-top: 1px solid var(--line);
+}
+#kaart-zoek-lijst [role="option"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.4rem;
+  padding: 0.4rem 0.3rem;
+  cursor: pointer;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.3;
+}
+#kaart-zoek-lijst [role="option"]:last-child { border-bottom: 0; }
+#kaart-zoek-lijst [role="option"][aria-selected="true"],
+#kaart-zoek-lijst [role="option"]:hover { background: #eef3fb; }
+.zk-soort {
+  flex: 0 0 100%;
+  font-size: 0.65rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.is-melding .zk-soort { color: #0b5cab; }
+.is-adres .zk-soort { color: #1a7a4c; }
+.zk-hoofd { font-weight: 650; color: var(--ink); }
+.zk-sub { flex: 1 1 100%; font-size: 0.75rem; color: var(--ink-soft); }
+.zk-sub .badge { margin-right: 0.25rem; }
+.kaart-zoek-status {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+.kaart-zoek-status.err { color: #8a1c1c; }
+.kaart-zoek-buurt {
+  margin: 0.4rem 0 0;
+  border-top: 1px solid var(--line);
+  padding-top: 0.35rem;
+  max-height: min(36vh, 260px);
+  overflow: auto;
+}
+.kaart-zoek-buurt h3 {
+  margin: 0 0 0.15rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+}
+.kaart-zoek-buurt .zk-adresnaam,
+.kaart-zoek-buurt .zk-leeg { margin: 0 0 0.35rem; font-size: 0.78rem; color: var(--ink-soft); }
+.kaart-zoek-buurt ul { list-style: none; margin: 0; padding: 0; }
+.kaart-zoek-buurt button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.4rem;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  padding: 0.4rem 0.2rem;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: inherit;
+}
+.kaart-zoek-buurt button:hover { background: #eef3fb; }
+.zk-afstand {
+  margin-left: auto;
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+}
+.zoek-pin-wrap { background: none !important; border: 0 !important; }
+.zoek-pin {
+  width: 18px;
+  height: 18px;
+  background: #0b5cab;
+  border: 2px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+}
+@media (max-width: 860px) {
+  .kaart-zoek-ctrl {
+    width: calc(100% - 20px);
+    max-width: 360px;
+  }
+  #kaart-zoek-lijst, .kaart-zoek-buurt { max-height: 28vh; }
+}

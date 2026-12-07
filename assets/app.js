@@ -181,6 +181,327 @@
   updateKadasterHint();
   window.MONITOR.map = map;
 
+  // ---------------------------------------------------------------- zoeken (adres + publicatienummer) ---
+  const ZOEK_STRAAL_M = 250;
+  const ZOEK_LS = "https://api.pdok.nl/bzk/locatieserver/search/v3_1";
+  const ZOEK_KENMERK_RE = /^(?:(?:gmb|prb|wsb|stcrt|stb|trb)-)?\d{4}-\d{3,}$/i;
+  const ZOEK_PREFIX_RE = /^(?:gmb|prb|wsb|stcrt|stb|trb)-?\d*$/i;
+  let zoekTimer = null, zoekAbort = null, zoekItems = [], zoekActief = -1, zoekPin = null;
+
+  function afstandMeter(lat1, lon1, lat2, lon2) {
+    const R = 6371000, r = Math.PI / 180;
+    const a = Math.sin((lat2 - lat1) * r / 2) ** 2 +
+      Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin((lon2 - lon1) * r / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(a));
+  }
+  function puntUitWkt(s) {
+    const m = /POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)\s*\)/i.exec(s || "");
+    return m ? { lon: +m[1], lat: +m[2] } : null;
+  }
+  function isKenmerkQuery(q) {
+    const n = q.trim().replace(/\s+/g, "-");
+    return ZOEK_KENMERK_RE.test(n) || (n.length >= 3 && ZOEK_PREFIX_RE.test(n) && /\d/.test(n));
+  }
+  function meldingenVoorZoek(q) {
+    const raw = q.trim();
+    if (raw.length < 2) return [];
+    const n = raw.toLowerCase().replace(/\s+/g, "-");
+    const tokens = raw.toLowerCase().split(/\s+/).filter(Boolean);
+    const kenmerkAchtig = isKenmerkQuery(raw);
+    const out = [];
+    data.forEach(d => {
+      const k = (d.kenmerk || "").toLowerCase();
+      let score = 0;
+      if (k === n) score = 100;
+      else if (n.length >= 4 && (k === n || k.endsWith("-" + n) || k.endsWith(n))) score = 90;
+      else if (n.length >= 4 && k.indexOf(n) !== -1) score = 80;
+      else if (!kenmerkAchtig && tokens.length) {
+        const hay = ((d.kenmerk || "") + " " + (d.titel || "") + " " + (d.locatie || "")).toLowerCase();
+        if (tokens.every(t => hay.indexOf(t) !== -1)) score = 40 + (hay.indexOf(tokens[0]) === 0 ? 10 : 0);
+      }
+      if (score) out.push({ soort: "melding", score: score, d: d });
+    });
+    out.sort((a, b) => b.score - a.score || a.d.kenmerk.localeCompare(b.d.kenmerk));
+    return out.slice(0, 8);
+  }
+  async function suggestAdressen(q, signal) {
+    const u = new URL(ZOEK_LS + "/suggest");
+    u.searchParams.set("q", q);
+    u.searchParams.set("fq", "type:(adres OR woonplaats OR postcode OR weg)");
+    u.searchParams.set("rows", "6");
+    const res = await fetch(u.toString(), { signal: signal, headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const json = await res.json();
+    return ((json.response && json.response.docs) || []).map(doc => ({ soort: "adres", doc: doc }));
+  }
+  async function lookupAdres(id) {
+    const u = new URL(ZOEK_LS + "/lookup");
+    u.searchParams.set("id", id);
+    const res = await fetch(u.toString(), { headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const json = await res.json();
+    const doc = json.response && json.response.docs && json.response.docs[0];
+    if (!doc) throw new Error("Adres niet gevonden");
+    const p = puntUitWkt(doc.centroide_ll);
+    if (!p || !Number.isFinite(p.lat)) throw new Error("Geen coördinaat voor dit adres");
+    return { doc: doc, lat: p.lat, lon: p.lon };
+  }
+
+  function zoekEls() {
+    return {
+      wr: document.querySelector(".kaart-zoek"),
+      input: $("kaart-zoek-in"),
+      lijst: $("kaart-zoek-lijst"),
+      status: $("kaart-zoek-status"),
+      buurt: $("kaart-zoek-buurt")
+    };
+  }
+  function zoekStatus(tekst, soort) {
+    const el = zoekEls().status;
+    if (!el) return;
+    el.textContent = tekst || "";
+    el.className = "kaart-zoek-status" + (soort ? " " + soort : "");
+    el.hidden = !tekst;
+  }
+  function sluitZoekLijst() {
+    const { input, lijst } = zoekEls();
+    if (lijst) { lijst.hidden = true; lijst.innerHTML = ""; }
+    if (input) input.setAttribute("aria-expanded", "false");
+    zoekItems = [];
+    zoekActief = -1;
+  }
+  function zetZoekActief(i) {
+    zoekActief = i;
+    const { lijst } = zoekEls();
+    if (!lijst) return;
+    lijst.querySelectorAll("[role='option']").forEach((el, idx) => {
+      el.setAttribute("aria-selected", idx === i ? "true" : "false");
+      if (idx === i) el.scrollIntoView({ block: "nearest" });
+    });
+  }
+  function tekenZoekLijst() {
+    const { input, lijst } = zoekEls();
+    if (!lijst) return;
+    lijst.innerHTML = "";
+    if (!zoekItems.length) { lijst.hidden = true; input.setAttribute("aria-expanded", "false"); return; }
+    zoekItems.forEach((it, i) => {
+      const li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.id = "kaart-zoek-opt-" + i;
+      li.setAttribute("aria-selected", i === zoekActief ? "true" : "false");
+      if (it.soort === "melding") {
+        li.className = "is-melding";
+        li.innerHTML = '<span class="zk-soort">Melding</span><span class="zk-hoofd">' + escapeHtml(it.d.kenmerk) +
+          "</span><span class=\"zk-sub\">" + badge(it.d.inschatting) + " " + escapeHtml(it.d.titel || "") + "</span>";
+      } else {
+        const typ = it.doc.type || "adres";
+        const label = typ === "woonplaats" ? "Woonplaats" : typ === "postcode" ? "Postcode" : typ === "weg" ? "Weg" : "Adres";
+        li.className = "is-adres";
+        li.innerHTML = '<span class="zk-soort">' + escapeHtml(label) + '</span><span class="zk-hoofd">' +
+          escapeHtml(it.doc.weergavenaam || "") + "</span>";
+      }
+      li.addEventListener("mousedown", ev => { ev.preventDefault(); kiesZoekItem(it); });
+      li.addEventListener("mouseenter", () => zetZoekActief(i));
+      lijst.appendChild(li);
+    });
+    lijst.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    input.setAttribute("aria-activedescendant", zoekActief >= 0 ? "kaart-zoek-opt-" + zoekActief : "");
+  }
+  function verbergZoekBuurt() {
+    const { buurt } = zoekEls();
+    if (buurt) { buurt.hidden = true; buurt.innerHTML = ""; }
+  }
+  function wisZoekPin() {
+    if (zoekPin) { map.removeLayer(zoekPin); zoekPin = null; }
+  }
+
+  function toonMeldingVanZoek(kenmerk) {
+    verbergZoekBuurt();
+    sluitZoekLijst();
+    toonView("kaart");
+    window.MONITOR.klaar.then(() => {
+      setTimeout(() => { map.invalidateSize(); toonOpKaart(kenmerk); }, 30);
+    });
+  }
+
+  function meldingenBinnenStraal(lat, lon, straal) {
+    return data.filter(d => d.heeft_coordinaat)
+      .map(d => ({ d: d, afstand: afstandMeter(lat, lon, d.lat, d.lon) }))
+      .filter(x => x.afstand <= straal)
+      .sort((a, b) => a.afstand - b.afstand || a.d.kenmerk.localeCompare(b.d.kenmerk));
+  }
+
+  function toonAdresOpKaart(lat, lon, naam, type) {
+    toonView("kaart");
+    const zoom = type === "woonplaats" ? 13 : type === "weg" || type === "postcode" ? 15 : 17;
+    map.stop();
+    map.setView([lat, lon], zoom, { animate: false });
+    wisZoekPin();
+    zoekPin = L.marker([lat, lon], {
+      icon: L.divIcon({
+        className: "zoek-pin-wrap",
+        html: '<div class="zoek-pin" title="' + escapeHtml(naam) + '"></div>',
+        iconSize: [24, 36], iconAnchor: [12, 34], popupAnchor: [0, -30]
+      }),
+      zIndexOffset: 1200,
+      keyboard: false
+    }).addTo(map);
+    zoekPin.bindPopup("<strong>" + escapeHtml(naam) + "</strong>", { closeButton: true, autoPan: false }).openPopup();
+    const buurt = meldingenBinnenStraal(lat, lon, ZOEK_STRAAL_M);
+    const box = zoekEls().buurt;
+    if (!box) return;
+    if (!buurt.length) {
+      box.hidden = false;
+      box.innerHTML = "<h3>" + escapeHtml(naam) + "</h3><p class=\"zk-leeg\">Geen meldingen binnen " + ZOEK_STRAAL_M + " m van dit punt.</p>";
+      zoekStatus("");
+      return;
+    }
+    const ul = document.createElement("ul");
+    buurt.forEach(x => {
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.innerHTML = badge(x.d.inschatting) + '<span class="zk-afstand">' + Math.round(x.afstand) + " m</span>" +
+        '<span class="zk-hoofd">' + escapeHtml(x.d.kenmerk) + "</span>" +
+        '<span class="zk-sub">' + escapeHtml(x.d.titel || "") + "</span>";
+      btn.addEventListener("click", () => toonMeldingVanZoek(x.d.kenmerk));
+      li.appendChild(btn);
+      ul.appendChild(li);
+    });
+    box.hidden = false;
+    box.innerHTML = "<h3>Meldingen binnen " + ZOEK_STRAAL_M + " m</h3><p class=\"zk-adresnaam\">" + escapeHtml(naam) + "</p>";
+    box.appendChild(ul);
+    zoekStatus("");
+  }
+
+  function kiesZoekItem(it) {
+    const { input } = zoekEls();
+    sluitZoekLijst();
+    if (!it) return;
+    if (it.soort === "melding") {
+      if (input) input.value = it.d.kenmerk;
+      zoekStatus("");
+      verbergZoekBuurt();
+      toonMeldingVanZoek(it.d.kenmerk);
+      return;
+    }
+    if (input) input.value = it.doc.weergavenaam || input.value;
+    zoekStatus("Adres opzoeken…");
+    lookupAdres(it.doc.id).then(r => {
+      toonAdresOpKaart(r.lat, r.lon, r.doc.weergavenaam || it.doc.weergavenaam, r.doc.type || it.doc.type);
+    }).catch(err => zoekStatus("Adres kon niet worden opgezocht (" + err.message + ").", "err"));
+  }
+
+  function voerZoekopdrachtUit() {
+    const { input } = zoekEls();
+    const q = (input && input.value || "").trim();
+    if (!q) { zoekStatus("Vul een adres of publicatienummer in."); return; }
+    if (zoekActief >= 0 && zoekItems[zoekActief]) { kiesZoekItem(zoekItems[zoekActief]); return; }
+    if (zoekItems.length === 1) { kiesZoekItem(zoekItems[0]); return; }
+    const treffers = meldingenVoorZoek(q);
+    if (isKenmerkQuery(q) || ZOEK_KENMERK_RE.test(q.trim().replace(/\s+/g, "-"))) {
+      if (treffers.length === 1) { kiesZoekItem(treffers[0]); return; }
+      if (treffers.length > 1) {
+        zoekItems = treffers;
+        zoekActief = 0;
+        tekenZoekLijst();
+        zoekStatus("Meerdere meldingen gevonden, kies er één.");
+        return;
+      }
+      sluitZoekLijst();
+      verbergZoekBuurt();
+      zoekStatus("Niet gevonden binnen de meldingen nabij het net.", "err");
+      return;
+    }
+    if (zoekItems.length > 1) {
+      zoekActief = zoekItems[0].soort === "melding" ? 0 : 0;
+      tekenZoekLijst();
+      zoekStatus("Meerdere treffers, kies een melding of een adres.");
+      return;
+    }
+    sluitZoekLijst();
+    zoekStatus("Geen adres of publicatienummer gevonden.", "err");
+  }
+
+  async function verversZoekSuggesties() {
+    const { input } = zoekEls();
+    const q = (input && input.value || "").trim();
+    verbergZoekBuurt();
+    zoekStatus("");
+    if (q.length < 2) { sluitZoekLijst(); return; }
+    const meldingen = meldingenVoorZoek(q);
+    const kenmerkAchtig = isKenmerkQuery(q) && ZOEK_KENMERK_RE.test(q.replace(/\s+/g, "-"));
+    let adressen = [];
+    if (!kenmerkAchtig && q.length >= 3) {
+      if (zoekAbort) zoekAbort.abort();
+      zoekAbort = new AbortController();
+      try { adressen = await suggestAdressen(q, zoekAbort.signal); }
+      catch (e) {
+        if (e.name === "AbortError") return;
+        zoekStatus("Adreszoeken is nu niet beschikbaar (" + e.message + ").", "err");
+      }
+    }
+    zoekItems = meldingen.concat(adressen);
+    zoekActief = zoekItems.length ? 0 : -1;
+    tekenZoekLijst();
+    if (!zoekItems.length) {
+      if (kenmerkAchtig) zoekStatus("Niet gevonden binnen de meldingen nabij het net.", "err");
+      else zoekStatus("Geen suggesties. Druk op Enter om te zoeken.");
+    }
+  }
+
+  function bouwZoekvenster() {
+    const ZoekCtrl = L.Control.extend({
+      options: { position: "topleft" },
+      onAdd: function () {
+        const wrap = L.DomUtil.create("div", "kaart-zoek-ctrl leaflet-control");
+        wrap.innerHTML =
+          '<form class="kaart-zoek" role="search" action="#">' +
+            '<label class="kaart-zoek-label" for="kaart-zoek-in">Zoeken</label>' +
+            '<div class="kaart-zoek-rij">' +
+              '<input type="search" id="kaart-zoek-in" placeholder="Adres of publicatienummer…" autocomplete="off" ' +
+                'aria-label="Zoek een adres of publicatienummer" aria-autocomplete="list" aria-controls="kaart-zoek-lijst" aria-expanded="false">' +
+              '<button type="submit" class="kaart-zoek-btn">Zoek</button>' +
+            "</div>" +
+            '<ul id="kaart-zoek-lijst" role="listbox" hidden></ul>' +
+            '<p id="kaart-zoek-status" class="kaart-zoek-status" role="status" hidden></p>' +
+            '<div id="kaart-zoek-buurt" class="kaart-zoek-buurt" hidden></div>' +
+          "</form>";
+        L.DomEvent.disableClickPropagation(wrap);
+        L.DomEvent.disableScrollPropagation(wrap);
+        return wrap;
+      }
+    });
+    new ZoekCtrl().addTo(map);
+    const { wr, input } = zoekEls();
+    if (!wr || !input) return;
+    wr.addEventListener("submit", ev => { ev.preventDefault(); voerZoekopdrachtUit(); });
+    input.addEventListener("input", () => {
+      clearTimeout(zoekTimer);
+      zoekTimer = setTimeout(verversZoekSuggesties, 300);
+    });
+    input.addEventListener("keydown", ev => {
+      if (ev.key === "ArrowDown") {
+        ev.preventDefault();
+        if (!zoekItems.length) return;
+        zetZoekActief((zoekActief + 1) % zoekItems.length);
+        tekenZoekLijst();
+      } else if (ev.key === "ArrowUp") {
+        ev.preventDefault();
+        if (!zoekItems.length) return;
+        zetZoekActief((zoekActief - 1 + zoekItems.length) % zoekItems.length);
+        tekenZoekLijst();
+      } else if (ev.key === "Escape") {
+        sluitZoekLijst();
+        zoekStatus("");
+      }
+    });
+    input.addEventListener("blur", () => { setTimeout(sluitZoekLijst, 180); });
+  }
+  bouwZoekvenster();
+
+
   let zoneGeo = null, lijnCasing = null, lijnKern = null;
   function isLuchtfoto() { return LUCHTFOTO_IDS.has(actieveBasiskaart); }
   function pasOverlayStijlAan() {
