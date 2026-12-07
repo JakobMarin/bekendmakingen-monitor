@@ -5,6 +5,515 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.649752,
+       51.850911
+      ],
+      [
+       4.648862,
+       51.850671
+      ],
+      [
+       4.648544,
+       51.850232
+      ],
+      [
+       4.648797,
+       51.84963
+      ],
+      [
+       4.646173,
+       51.847784
+      ],
+      [
+       4.645075,
+       51.846989
+      ],
+      [
+       4.643305,
+       51.845887
+      ],
+      [
+       4.641272,
+       51.844331
+      ],
+      [
+       4.64052,
+       51.843957
+      ],
+      [
+       4.640633,
+       51.843672
+      ],
+      [
+       4.64132,
+       51.843089
+      ],
+      [
+       4.642112,
+       51.842692
+      ],
+      [
+       4.643317,
+       51.841927
+      ],
+      [
+       4.643459,
+       51.841526
+      ],
+      [
+       4.644804,
+       51.840444
+      ],
+      [
+       4.644896,
+       51.839773
+      ],
+      [
+       4.647556,
+       51.83776
+      ],
+      [
+       4.648791,
+       51.838422
+      ],
+      [
+       4.64589,
+       51.840249
+      ],
+      [
+       4.644218,
+       51.84148
+      ],
+      [
+       4.647087,
+       51.843226
+      ],
+      [
+       4.648778,
+       51.844177
+      ],
+      [
+       4.649653,
+       51.843729
+      ],
+      [
+       4.650518,
+       51.843785
+      ],
+      [
+       4.651474,
+       51.843355
+      ],
+      [
+       4.654105,
+       51.844781
+      ],
+      [
+       4.655234,
+       51.843663
+      ],
+      [
+       4.65432,
+       51.843205
+      ],
+      [
+       4.654759,
+       51.842889
+      ],
+      [
+       4.654997,
+       51.843209
+      ],
+      [
+       4.655558,
+       51.843699
+      ],
+      [
+       4.654591,
+       51.844867
+      ],
+      [
+       4.654173,
+       51.84557
+      ],
+      [
+       4.653279,
+       51.845631
+      ],
+      [
+       4.651856,
+       51.846461
+      ],
+      [
+       4.651435,
+       51.847381
+      ],
+      [
+       4.650971,
+       51.847613
+      ],
+      [
+       4.65017,
+       51.848531
+      ],
+      [
+       4.649467,
+       51.85007
+      ],
+      [
+       4.649704,
+       51.850491
+      ],
+      [
+       4.649752,
+       51.850911
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-567522",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Hendrik-Ido-Ambacht",
+    "type": "andere melding",
+    "titel": "Melding voor het graven in bodem op de locatie Onderdijk, Onderdijkserijdijk, Gerard Alewijnstraat e.o. te Hendrik Ido Ambacht zaaknummer 9003752603",
+    "locatie": "",
+    "toelichting": "Melding voor het graven in bodem op de locatie Onderdijk, Onderdijkserijdijk, Gerard Alewijnstraat e.o. te Hendrik Ido Ambacht zaaknummer 9003752603",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567522.html",
+    "uitgever": "Hendrik-Ido-Ambacht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 66.6,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.473414,
+       52.049157
+      ],
+      [
+       4.473352,
+       52.048852
+      ],
+      [
+       4.475294,
+       52.048737
+      ],
+      [
+       4.475516,
+       52.049004
+      ],
+      [
+       4.475507,
+       52.049119
+      ],
+      [
+       4.474354,
+       52.04938
+      ],
+      [
+       4.473414,
+       52.049157
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-568834",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Zoetermeer",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Project Soeterdael nabij Bijdorplaan te Zoetermeer",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Project Soeterdael nabij Bijdorplaan te Zoetermeer",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-568834.html",
+    "uitgever": "Zoetermeer",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 19.8,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.348168,
+       51.999294
+      ],
+      [
+       4.348397,
+       51.997318
+      ],
+      [
+       4.348973,
+       51.997277
+      ],
+      [
+       4.348755,
+       51.999307
+      ],
+      [
+       4.348168,
+       51.999294
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-568847",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Delft",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag vergunning voor het kappen van 3 bomen i.v.m. herinrichting van de Prinses Beatrixlaan ter hoogte van kruising Westlandseweg en Prinses Beatrixlaan in Delft",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aanvraag vergunning voor het kappen van 3 bomen i.v.m. herinrichting van de Prinses Beatrixlaan ter hoogte van kruising Westlandseweg en Prinses Beatrixlaan in Delft",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-568847.html",
+    "uitgever": "Delft",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.987532,
+       52.18256
+      ],
+      [
+       4.987556,
+       52.181421
+      ],
+      [
+       4.989923,
+       52.185385
+      ],
+      [
+       4.988494,
+       52.185377
+      ],
+      [
+       4.988102,
+       52.18535
+      ],
+      [
+       4.987583,
+       52.185339
+      ],
+      [
+       4.987528,
+       52.183669
+      ],
+      [
+       4.987539,
+       52.182682
+      ],
+      [
+       4.987602,
+       52.182671
+      ],
+      [
+       4.987532,
+       52.18256
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-43532",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving vergunningaanvraag voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te Rijksweg A2 Oostzijde 1 3621ZZ Breukelen",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving vergunningaanvraag voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te Rijksweg A2 Oostzijde 1 3621ZZ Breukelen",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43532.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 17.4,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.345302,
+       52.03764
+      ],
+      [
+       4.345387,
+       52.036775
+      ],
+      [
+       4.356394,
+       52.037305
+      ],
+      [
+       4.356444,
+       52.03797
+      ],
+      [
+       4.345302,
+       52.03764
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-43648",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg ter hoogte van A13 hectometer 5,9",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg ter hoogte van A13 hectometer 5,9",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43648.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.863665,
+       51.825902
+      ],
+      [
+       4.859189,
+       51.825248
+      ],
+      [
+       4.859411,
+       51.824992
+      ],
+      [
+       4.863839,
+       51.825571
+      ],
+      [
+       4.863665,
+       51.825902
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-43650",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te A15 ter hoogte van hectometer 89,1",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te A15 ter hoogte van hectometer 89,1",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43650.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      5.075694,
+      52.095882
+     ],
+     [
+      5.075977,
+      52.097243
+     ],
+     [
+      5.075475,
+      52.097283
+     ],
+     [
+      5.075513,
+      52.09756
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-32192",
+    "datum": "2026-12-07",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap De Stichtse Rijnlanden",
+    "type": "omgevingsvergunning",
+    "titel": "Hoogheemraadschap De Stichtse Rijnlanden – Geen vergunning nodig voor aanvraag omgevingsvergunning voor het leggen van kabels op de locatie bij Vleutenseweg 678 te Utrecht (code HDSR776276)",
+    "locatie": "",
+    "toelichting": "Hoogheemraadschap De Stichtse Rijnlanden – Geen vergunning nodig voor aanvraag omgevingsvergunning voor het leggen van kabels op de locatie bij Vleutenseweg 678 te Utrecht (code HDSR776276)",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-32192.html",
+    "uitgever": "Hoogheemraadschap De Stichtse Rijnlanden",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 82.5,
+    "eerst_gezien": "2026-12-07",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "MultiPolygon",
     "coordinates": [
      [
