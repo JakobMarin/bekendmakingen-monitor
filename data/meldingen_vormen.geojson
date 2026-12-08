@@ -9,6 +9,245 @@
     "coordinates": [
      [
       [
+       4.446349,
+       52.00416
+      ],
+      [
+       4.447246,
+       52.004289
+      ],
+      [
+       4.448419,
+       52.002073
+      ],
+      [
+       4.447061,
+       52.001846
+      ],
+      [
+       4.446349,
+       52.00416
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-570065",
+    "datum": "2026-12-08",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Pijnacker-Nootdorp",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Koolzaadakker 1 t/m 63 te Pijnacker",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Koolzaadakker 1 t/m 63 te Pijnacker",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570065.html",
+    "uitgever": "Pijnacker-Nootdorp",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 52.7,
+    "eerst_gezien": "2026-12-08",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.32524,
+       52.075277
+      ],
+      [
+       4.325816,
+       52.075519
+      ],
+      [
+       4.325897,
+       52.075454
+      ],
+      [
+       4.325324,
+       52.075217
+      ],
+      [
+       4.32524,
+       52.075277
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-570809",
+    "datum": "2026-12-08",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, ter hoogte van de Scheldestraat 46",
+    "locatie": "ter hoogte van de Scheldestraat 46",
+    "toelichting": "Aangevraagd, ter hoogte van de Scheldestraat 46",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570809.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 65.0,
+    "eerst_gezien": "2026-12-08",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.326277,
+       52.07347
+      ],
+      [
+       4.326325,
+       52.073461
+      ],
+      [
+       4.326275,
+       52.073411
+      ],
+      [
+       4.326249,
+       52.073416
+      ],
+      [
+       4.326277,
+       52.07347
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-570883",
+    "datum": "2026-12-08",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, ter hoogte van het Spaarneplein hoek Dintelstraat",
+    "locatie": "ter hoogte van het Spaarneplein hoek Dintelstraat",
+    "toelichting": "Aangevraagd, ter hoogte van het Spaarneplein hoek Dintelstraat",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570883.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 7.5,
+    "eerst_gezien": "2026-12-08",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.751302,
+      52.069024
+     ],
+     [
+      4.750744,
+      52.068221
+     ],
+     [
+      4.751536,
+      52.067901
+     ],
+     [
+      4.752892,
+      52.067981
+     ],
+     [
+      4.753636,
+      52.068937
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-571126",
+    "datum": "2026-12-08",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Bodegraven-Reeuwijk",
+    "type": "overige overheidsinformatie",
+    "titel": "Verwijdering en opslag van trailer aan Beneluxweg/Frankrijkweg te Bodegraven",
+    "locatie": "Frankrijkweg, Bodegraven",
+    "toelichting": "Verwijdering en opslag van trailer aan Beneluxweg/Frankrijkweg te Bodegraven",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-571126.html",
+    "uitgever": "Bodegraven-Reeuwijk",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 12.0,
+    "eerst_gezien": "2026-12-08",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.034825,
+       52.121544
+      ],
+      [
+       5.035298,
+       52.121952
+      ],
+      [
+       5.035297,
+       52.121955
+      ],
+      [
+       5.034825,
+       52.121544
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-20964",
+    "datum": "2026-12-08",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Provinciaal blad Utrecht",
+    "type": "omgevingsvergunning",
+    "titel": "Ontvangen aanvraag voor een omgevingsvergunning kabel- en leidingenactiviteit - N230 Zuilensering (Floraweg) ter hoogte van hm 0,5 in Maarssen",
+    "locatie": "N230 Zuilensering (Floraweg) ter hoogte van hm 0,5 in Maarssen",
+    "toelichting": "N230 Zuilensering (Floraweg) ter hoogte van hm 0,5 in Maarssen",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-20964.html",
+    "uitgever": "Utrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-08",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        4.649752,
        51.850911
       ],
