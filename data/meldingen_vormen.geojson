@@ -9,6 +9,210 @@
     "coordinates": [
      [
       [
+       5.390546,
+       52.153859
+      ],
+      [
+       5.390575,
+       52.153809
+      ],
+      [
+       5.390549,
+       52.153862
+      ],
+      [
+       5.390546,
+       52.153859
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-572356",
+    "datum": "2026-12-09",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Amersfoort",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning voor het leggen van een laagspanningskabel en mantelbuis op het perceel op de Zuidsingel t.h.v. 29",
+    "locatie": "op de Zuidsingel t.h.v. 29",
+    "toelichting": "Verleende omgevingsvergunning voor het leggen van een laagspanningskabel en mantelbuis op het perceel op de Zuidsingel t.h.v. 29",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572356.html",
+    "uitgever": "Amersfoort",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 91.0,
+    "eerst_gezien": "2026-12-09",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.268565,
+       52.058875
+      ],
+      [
+       5.268379,
+       52.058759
+      ],
+      [
+       5.268852,
+       52.058397
+      ],
+      [
+       5.269047,
+       52.058505
+      ],
+      [
+       5.268565,
+       52.058875
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-572912",
+    "datum": "2026-12-09",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Utrechtse Heuvelrug",
+    "type": "andere melding",
+    "titel": "Kennisgeving melding milieubelastende activiteit -Kleinloolaan 5 3972KB Driebergen-Rijsenburg",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit -Kleinloolaan 5 3972KB Driebergen-Rijsenburg",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572912.html",
+    "uitgever": "Utrechtse Heuvelrug",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 30.7,
+    "eerst_gezien": "2026-12-09",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.282034,
+       52.099837
+      ],
+      [
+       4.281969,
+       52.099892
+      ],
+      [
+       4.282035,
+       52.099925
+      ],
+      [
+       4.282108,
+       52.099871
+      ],
+      [
+       4.282034,
+       52.099837
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-573196",
+    "datum": "2026-12-09",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Scheveningseweg - Kanaalweg ongenummerd",
+    "locatie": "Scheveningseweg - Kanaalweg ongenummerd",
+    "toelichting": "Aangevraagd, Scheveningseweg - Kanaalweg ongenummerd",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-573196.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 2.6,
+    "eerst_gezien": "2026-12-09",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.880263,
+       51.503666
+      ],
+      [
+       3.880368,
+       51.505757
+      ],
+      [
+       3.877341,
+       51.506962
+      ],
+      [
+       3.876313,
+       51.507145
+      ],
+      [
+       3.871,
+       51.507915
+      ],
+      [
+       3.869476,
+       51.507723
+      ],
+      [
+       3.87047,
+       51.504496
+      ],
+      [
+       3.880263,
+       51.503666
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-573319",
+    "datum": "2026-12-09",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Goes",
+    "type": "omgevingsvergunning",
+    "titel": "Klaphekkeweg, De Puyeweg, Deltaweg, 's-Heer Hendrikskinderendijk, Tiendenplein,  Middelburgsestraat, Evertsenstraat - Verlengen beslistermijn omgevingsvergunning voor wijzigen van het aanleggen van glasvezelverbinding, verbinden van hoogspanning",
+    "locatie": "Klaphekkeweg, De Puyeweg, Deltaweg, 's-Heer Hendrikskinderendijk, Tiendenplein,  Middelburgsestraat, Evertsenstraat",
+    "toelichting": "Verlengen beslistermijn omgevingsvergunning voor wijzigen van het aanleggen van glasvezelverbinding, verbinden van hoogspanning",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-573319.html",
+    "uitgever": "Goes",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-09",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        4.446349,
        52.00416
       ],
