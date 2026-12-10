@@ -5,6 +5,1022 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       4.50391,
+       51.943413
+      ],
+      [
+       4.503879,
+       51.943485
+      ]
+     ],
+     [
+      [
+       4.503879,
+       51.943485
+      ],
+      [
+       4.506096,
+       51.943915
+      ],
+      [
+       4.507241,
+       51.943411
+      ],
+      [
+       4.506959,
+       51.943687
+      ]
+     ],
+     [
+      [
+       4.506959,
+       51.943687
+      ],
+      [
+       4.50751,
+       51.943764
+      ]
+     ],
+     [
+      [
+       4.506959,
+       51.943687
+      ],
+      [
+       4.506138,
+       51.943996
+      ],
+      [
+       4.503834,
+       51.943592
+      ]
+     ],
+     [
+      [
+       4.503834,
+       51.943592
+      ],
+      [
+       4.503789,
+       51.943664
+      ]
+     ],
+     [
+      [
+       4.503789,
+       51.943664
+      ],
+      [
+       4.506224,
+       51.944077
+      ],
+      [
+       4.507,
+       51.943805
+      ]
+     ],
+     [
+      [
+       4.503879,
+       51.943485
+      ],
+      [
+       4.503489,
+       51.943374
+      ]
+     ],
+     [
+      [
+       4.503489,
+       51.943374
+      ],
+      [
+       4.503385,
+       51.943481
+      ]
+     ],
+     [
+      [
+       4.503385,
+       51.943481
+      ],
+      [
+       4.503587,
+       51.943531
+      ]
+     ],
+     [
+      [
+       4.503587,
+       51.943531
+      ],
+      [
+       4.503834,
+       51.943592
+      ]
+     ],
+     [
+      [
+       4.503834,
+       51.943592
+      ],
+      [
+       4.503879,
+       51.943485
+      ]
+     ],
+     [
+      [
+       4.496934,
+       51.94239
+      ],
+      [
+       4.500537,
+       51.942606
+      ],
+      [
+       4.501869,
+       51.942912
+      ],
+      [
+       4.503385,
+       51.943481
+      ]
+     ],
+     [
+      [
+       4.503385,
+       51.943481
+      ],
+      [
+       4.503556,
+       51.943559
+      ]
+     ],
+     [
+      [
+       4.503556,
+       51.943559
+      ],
+      [
+       4.503789,
+       51.943664
+      ]
+     ],
+     [
+      [
+       4.497024,
+       51.942291
+      ],
+      [
+       4.500756,
+       51.94258
+      ],
+      [
+       4.503489,
+       51.943374
+      ]
+     ],
+     [
+      [
+       4.503489,
+       51.943374
+      ],
+      [
+       4.503548,
+       51.943329
+      ]
+     ],
+     [
+      [
+       4.50334,
+       51.943561
+      ],
+      [
+       4.503292,
+       51.943795
+      ]
+     ],
+     [
+      [
+       4.503292,
+       51.943795
+      ],
+      [
+       4.503556,
+       51.943559
+      ]
+     ],
+     [
+      [
+       4.503556,
+       51.943559
+      ],
+      [
+       4.503587,
+       51.943531
+      ]
+     ],
+     [
+      [
+       4.503587,
+       51.943531
+      ],
+      [
+       4.503691,
+       51.943438
+      ]
+     ],
+     [
+      [
+       4.503292,
+       51.943795
+      ],
+      [
+       4.503232,
+       51.943857
+      ]
+     ],
+     [
+      [
+       4.503232,
+       51.943857
+      ],
+      [
+       4.503789,
+       51.943664
+      ]
+     ],
+     [
+      [
+       4.498921,
+       51.942701
+      ],
+      [
+       4.502325,
+       51.94412
+      ],
+      [
+       4.502907,
+       51.944116
+      ],
+      [
+       4.503232,
+       51.943857
+      ]
+     ],
+     [
+      [
+       4.493279,
+       51.941148
+      ],
+      [
+       4.494816,
+       51.942122
+      ],
+      [
+       4.496891,
+       51.942398
+      ],
+      [
+       4.497461,
+       51.940767
+      ],
+      [
+       4.49783,
+       51.940491
+      ]
+     ],
+     [
+      [
+       4.497369,
+       51.940263
+      ],
+      [
+       4.497715,
+       51.940445
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-568255",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM VERLEGDE BOSDREEF/ BOEZEMBOCHT TE ROTTERDAM",
+    "locatie": "Verlegde Bosdreef, Rotterdam",
+    "toelichting": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM VERLEGDE BOSDREEF/ BOEZEMBOCHT TE ROTTERDAM",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-568255.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 29.5,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.684642,
+      51.836483
+     ],
+     [
+      4.684665,
+      51.836469
+     ],
+     [
+      4.684494,
+      51.836253
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-575655",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Papendrecht",
+    "type": "ander besluit van algemene strekking",
+    "titel": "Verleende vergunning kabels en leidingen MOOR 671555 voor Jan van Goijenstraat 2, Leidingwerkzaamheden, Stedin.",
+    "locatie": "",
+    "toelichting": "Verleende vergunning kabels en leidingen MOOR 671555 voor Jan van Goijenstraat 2, Leidingwerkzaamheden, Stedin.",
+    "waarom": "Graafwerk door netbeheerder: vrijwel zeker werk aan kabels/leidingen. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé, uitvoeringsdatum en soort kabel/leiding.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575655.html",
+    "uitgever": "Papendrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 35.3,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.979397,
+       52.225368
+      ],
+      [
+       4.979363,
+       52.225319
+      ],
+      [
+       4.978992,
+       52.225202
+      ],
+      [
+       4.979453,
+       52.224543
+      ],
+      [
+       4.979923,
+       52.224645
+      ],
+      [
+       4.980035,
+       52.224479
+      ],
+      [
+       4.980151,
+       52.224517
+      ],
+      [
+       4.979992,
+       52.224832
+      ],
+      [
+       4.979519,
+       52.224727
+      ],
+      [
+       4.979401,
+       52.22489
+      ],
+      [
+       4.979288,
+       52.224856
+      ],
+      [
+       4.979054,
+       52.225193
+      ],
+      [
+       4.979416,
+       52.225304
+      ],
+      [
+       4.979397,
+       52.225368
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-576505",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad De Ronde Venen",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het plaatsen van damwanden in de jachthaven, Groenlandse kade 13, 3645BA Vinkeveen",
+    "locatie": "Groenlandse kade 13, 3645BA Vinkeveen",
+    "toelichting": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het plaatsen van damwanden in de jachthaven, Groenlandse kade 13, 3645BA Vinkeveen",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-576505.html",
+    "uitgever": "De Ronde Venen",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 76.5,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.019093,
+       51.953206
+      ],
+      [
+       4.020612,
+       51.953426
+      ],
+      [
+       4.020615,
+       51.953429
+      ],
+      [
+       4.019093,
+       51.953206
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-44073",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving van het buiten behandeling stellen van een aanvraag tot een omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving van het buiten behandeling stellen van een aanvraag tot een omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-44073.html",
+    "uitgever": "Ministerie van Infrastructuur en Waterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 76.1,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.034578,
+       51.65593
+      ],
+      [
+       4.03368,
+       51.655942
+      ],
+      [
+       4.033726,
+       51.655899
+      ],
+      [
+       4.034542,
+       51.655893
+      ],
+      [
+       4.034578,
+       51.65593
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-44263",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg tussen Maatje Hanings Jobweg en Rijksweg",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg tussen Maatje Hanings Jobweg en Rijksweg",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-44263.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 12.7,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.580162,
+         51.938196
+        ],
+        [
+         4.580124,
+         51.938228
+        ],
+        [
+         4.580111,
+         51.93824
+        ],
+        [
+         4.580162,
+         51.938196
+        ],
+        [
+         4.580168,
+         51.938191
+        ],
+        [
+         4.580174,
+         51.938186
+        ],
+        [
+         4.58025,
+         51.93812
+        ],
+        [
+         4.580273,
+         51.938097
+        ],
+        [
+         4.580318,
+         51.938063
+        ],
+        [
+         4.580272,
+         51.938097
+        ],
+        [
+         4.58025,
+         51.93812
+        ],
+        [
+         4.580172,
+         51.938187
+        ],
+        [
+         4.580168,
+         51.938191
+        ],
+        [
+         4.580162,
+         51.938196
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.579423,
+         51.938126
+        ],
+        [
+         4.579307,
+         51.938211
+        ],
+        [
+         4.579307,
+         51.938211
+        ],
+        [
+         4.578869,
+         51.93857
+        ],
+        [
+         4.57883,
+         51.938602
+        ],
+        [
+         4.57883,
+         51.938602
+        ],
+        [
+         4.57883,
+         51.938602
+        ],
+        [
+         4.579307,
+         51.938211
+        ],
+        [
+         4.579423,
+         51.938126
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.579733,
+         51.938558
+        ],
+        [
+         4.57932,
+         51.938901
+        ],
+        [
+         4.579277,
+         51.938881
+        ],
+        [
+         4.579235,
+         51.938916
+        ],
+        [
+         4.579277,
+         51.938882
+        ],
+        [
+         4.579576,
+         51.939018
+        ],
+        [
+         4.57932,
+         51.938901
+        ],
+        [
+         4.579516,
+         51.938741
+        ],
+        [
+         4.579733,
+         51.938558
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.578789,
+        51.938629
+       ],
+       [
+        4.578869,
+        51.93857
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.578873,
+        51.938567
+       ],
+       [
+        4.579439,
+        51.938147
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.580085,
+        51.938249
+       ],
+       [
+        4.580172,
+        51.938187
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.580174,
+        51.938186
+       ],
+       [
+        4.580437,
+        51.937999
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579664,
+        51.938571
+       ],
+       [
+        4.579308,
+        51.938895
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579308,
+        51.938895
+       ],
+       [
+        4.579256,
+        51.938943
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579256,
+        51.938943
+       ],
+       [
+        4.579235,
+        51.938961
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579254,
+        51.938942
+       ],
+       [
+        4.579256,
+        51.938943
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.579256,
+        51.938943
+       ],
+       [
+        4.579472,
+        51.939049
+       ]
+      ]
+     }
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-32562",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Verleendevergunning voor het aanbrengen van een kabel ter hoogte van Schinkelsveen 39 in Capelle aan den IJssel",
+    "locatie": "Schinkelsveen 39, 2907XG Capelle aan den IJssel",
+    "toelichting": "Verleendevergunning voor het aanbrengen van een kabel ter hoogte van Schinkelsveen 39 in Capelle aan den IJssel",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-32562.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 16.5,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "vlak+lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.532977,
+         51.990535
+        ],
+        [
+         4.534832,
+         51.995252
+        ],
+        [
+         4.529637,
+         51.996104
+        ],
+        [
+         4.530586,
+         51.998376
+        ],
+        [
+         4.530997,
+         51.998301
+        ],
+        [
+         4.530126,
+         51.996207
+        ],
+        [
+         4.535457,
+         51.99534
+        ],
+        [
+         4.535477,
+         51.995377
+        ],
+        [
+         4.536363,
+         51.997008
+        ],
+        [
+         4.536866,
+         51.996969
+        ],
+        [
+         4.536053,
+         51.995289
+        ],
+        [
+         4.533649,
+         51.990171
+        ],
+        [
+         4.533214,
+         51.990184
+        ],
+        [
+         4.530075,
+         51.991613
+        ],
+        [
+         4.530247,
+         51.991866
+        ],
+        [
+         4.532977,
+         51.990535
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.530958,
+        51.997901
+       ],
+       [
+        4.530287,
+        51.996593
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.530218,
+        51.996428
+       ],
+       [
+        4.535459,
+        51.995352
+       ],
+       [
+        4.535475,
+        51.995381
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.535475,
+        51.995381
+       ],
+       [
+        4.536593,
+        51.997459
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.535457,
+        51.995427
+       ],
+       [
+        4.535475,
+        51.995381
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.535475,
+        51.995381
+       ],
+       [
+        4.535477,
+        51.995377
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.530151,
+        51.991724
+       ],
+       [
+        4.530097,
+        51.991749
+       ]
+      ]
+     }
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-32720",
+    "datum": "2026-12-10",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het aanbrengen van kabels en leidingen nabij Wilgenlei in Bleiswijk",
+    "locatie": "Wilgenlei 56-TNVK, Bleiswijk",
+    "toelichting": "Aanvraag vergunning voor het aanbrengen van kabels en leidingen nabij Wilgenlei in Bleiswijk",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-32720.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-10",
+    "vorm_type": "vlak+lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
