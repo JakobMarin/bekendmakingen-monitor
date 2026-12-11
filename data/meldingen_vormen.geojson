@@ -5,6 +5,237 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.360181,
+       51.996825
+      ],
+      [
+       4.359923,
+       51.997302
+      ],
+      [
+       4.360103,
+       51.996962
+      ],
+      [
+       4.360096,
+       51.99696
+      ],
+      [
+       4.359909,
+       51.997299
+      ],
+      [
+       4.360161,
+       51.996827
+      ],
+      [
+       4.360105,
+       51.996957
+      ],
+      [
+       4.360181,
+       51.996825
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-577447",
+    "datum": "2026-12-11",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Delft",
+    "type": "omgevingsvergunning",
+    "titel": "Verlenging beslistermijn omgevingsvergunning, het verwijderen en opnieuw aanleggen van lage druk leidingen middels een open ontgraving, Arthur van Schendelplein Delft, Dirk Costerplein Delft, Hendrik Tollensstraat Delft, Nicolaas Beetslaan Delft, Voorhofdreef Delft, Vulcanusweg Delft",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verlenging beslistermijn omgevingsvergunning, het verwijderen en opnieuw aanleggen van lage druk leidingen middels een open ontgraving, Arthur van Schendelplein Delft, Dirk Costerplein Delft, Hendrik Tollensstraat Delft, Nicolaas Beetslaan Delft, Voorhofdreef Delft, Vulcanusweg Delft",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-577447.html",
+    "uitgever": "Delft",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 25.9,
+    "eerst_gezien": "2026-12-11",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       4.47714,
+       51.911515
+      ],
+      [
+       4.476554,
+       51.912481
+      ]
+     ],
+     [
+      [
+       4.476554,
+       51.912481
+      ],
+      [
+       4.477241,
+       51.911542
+      ]
+     ],
+     [
+      [
+       4.473528,
+       51.916197
+      ],
+      [
+       4.473765,
+       51.915947
+      ]
+     ],
+     [
+      [
+       4.473765,
+       51.915947
+      ],
+      [
+       4.475517,
+       51.913435
+      ],
+      [
+       4.476554,
+       51.912481
+      ]
+     ],
+     [
+      [
+       4.474274,
+       51.915942
+      ],
+      [
+       4.474167,
+       51.916193
+      ]
+     ],
+     [
+      [
+       4.473501,
+       51.916062
+      ],
+      [
+       4.473765,
+       51.915947
+      ]
+     ],
+     [
+      [
+       4.471295,
+       51.920925
+      ],
+      [
+       4.471813,
+       51.918323
+      ],
+      [
+       4.47261,
+       51.917007
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-577778",
+    "datum": "2026-12-11",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving besluit maatwerkvoorschriften omgevingsplan voor het lozen van grondwater aan de Westersingel te Rotterdam",
+    "locatie": "Westersingel, Rotterdam",
+    "toelichting": "Kennisgeving besluit maatwerkvoorschriften omgevingsplan voor het lozen van grondwater aan de Westersingel te Rotterdam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-577778.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 11.3,
+    "eerst_gezien": "2026-12-11",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.886793,
+       52.202977
+      ],
+      [
+       4.886696,
+       52.201522
+      ],
+      [
+       4.888993,
+       52.201649
+      ],
+      [
+       4.890223,
+       52.201621
+      ],
+      [
+       4.890155,
+       52.202385
+      ],
+      [
+       4.890216,
+       52.201624
+      ],
+      [
+       4.888993,
+       52.201654
+      ],
+      [
+       4.886702,
+       52.201527
+      ],
+      [
+       4.886793,
+       52.202977
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-578277",
+    "datum": "2026-12-11",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad De Ronde Venen",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het verwijderen en aanleggen van ondergrondse hoogspannings- en datakabels , Tussen Veenweg 118 en 121 en nabij Wagenmaker 199 in Wilnis",
+    "locatie": "Tussen Veenweg 118 en 121 en nabij Wagenmaker 199 in Wilnis",
+    "toelichting": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het verwijderen en aanleggen van ondergrondse hoogspannings- en datakabels , Tussen Veenweg 118 en 121 en nabij Wagenmaker 199 in Wilnis",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578277.html",
+    "uitgever": "De Ronde Venen",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-11",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "MultiLineString",
     "coordinates": [
      [
