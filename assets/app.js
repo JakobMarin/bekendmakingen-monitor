@@ -638,10 +638,16 @@
     h += regel("Binnen " + CFG.bufferMeters + " m van het net", bufferTekst(d), "", popup);
     return h;
   }
+  // Attenderingsmail (TEST): afgehandeld door assets/attendering.js via data-attender.
+  function attenderKnop(d) {
+    return d.heeft_coordinaat ? '<div class="row"><button type="button" class="attender-btn" data-attender="' + escapeHtml(d.kenmerk) +
+      '" title="Conceptmail (test) aan het bevoegd gezag namens de Leidingendesk Stedin">✉ Attenderingsmail</button></div>' : "";
+  }
   function popupHtml(d) {
     const u = veiligeUrl(d.url);
     return '<div class="popup"><h3>' + escapeHtml(d.titel) + "</h3>" + badge(d.inschatting) + velden(d, true) +
-      (u ? '<div class="row"><a href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">Officiële bekendmaking</a></div>' : "") + "</div>";
+      (u ? '<div class="row"><a href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">Officiële bekendmaking</a></div>' : "") +
+      attenderKnop(d) + "</div>";
   }
 
   function toonDetail(kenmerk, vanLijst) {
@@ -653,7 +659,8 @@
     $("list-view").classList.add("is-hidden");
     el.innerHTML = '<button type="button" class="back" id="btn-terug">← Terug naar de lijst</button>' + badge(d.inschatting) +
       "<h2>" + escapeHtml(d.titel) + "</h2><dl>" + velden(d, false) + "</dl>" +
-      (u ? '<a class="officieel" href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">Open officiële bekendmaking</a>' : "");
+      (u ? '<a class="officieel" href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">Open officiële bekendmaking</a>' : "") +
+      attenderKnop(d);
     $("btn-terug").addEventListener("click", sluitDetail);
     const marker = markersById.get(kenmerk);
     markeerActief(kenmerk);

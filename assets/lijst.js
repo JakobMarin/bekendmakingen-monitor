@@ -176,6 +176,8 @@
     return [
       { title: "", field: "_kaart", formatter: kaartKnop, headerSort: false, width: 64, frozen: true, download: false,
         cellClick: (e, cell) => { e.stopPropagation(); naarKaart(cell.getRow().getData().kenmerk); }, vast: true },
+      { title: "", field: "_mail", headerSort: false, width: 58, frozen: true, download: false, vast: true,
+        formatter: cell => cell.getRow().getData().heeft_coordinaat ? '<button type="button" class="kaart-btn attender-btn-lijst" data-attender="' + esc(cell.getRow().getData().kenmerk) + '" title="Attenderingsmail (test)">✉</button>' : "" },
       { title: "Review", field: "_review", formatter: reviewFormatter, headerSort: false, width: 150, frozen: true, download: false,
         cellClick: (e, cell) => {
           const b = e.target.closest("button[data-o]");

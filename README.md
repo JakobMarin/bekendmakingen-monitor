@@ -111,6 +111,18 @@ Lukt de API niet, dan valt de site terug op `data/meldingen.geojson`.
   zoomniveau 17 met een tijdelijke pin; daaronder staat een lijst meldingen binnen 250 m,
   klikbaar. Ontbreekt een publicatienummer in de data: *Niet gevonden binnen de meldingen
   nabij het net.*
+- **Attenderingsmail (TEST)**: knop *✉ Attenderingsmail* in de popup, het detailpaneel en de
+  lijst-tab. Opent een bewerkbaar voorbeeld van een **conceptmail** aan het bevoegd gezag
+  (en via hen de initiatiefnemer), namens de fictieve *Leidingendesk Stedin (test)*
+  `leidingendesk@example.nl`. Bevat een kaartje (BRT, melding in rood, net groen, zone), de
+  afstand tot het net, veiligheid, voorwaarden/toestemming, KLIC-meldplicht en
+  Oriëntatieverzoek, plus alinea's op basis van de werkzaamheden (graven, bouw/heien,
+  boren, bomen, sloop, grondverzet, evenement, weg/infra). Download als `.eml`
+  (`X-Unsent: 1`, opent in Outlook als concept met kaart inline), kopieer de tekst of download
+  de kaart als PNG. **De site verstuurt niets.** Adres: eerst een e-mailadres uit de tekst van
+  de bekendmaking, anders het algemene adres uit het Register van Overheidsorganisaties
+  (`config/bevoegd_gezag_contact.json`, opnieuw te maken met `scripts/build_bevoegd_gezag.py`).
+  Bronnen van alle regels in de tekst: `config/attendering_bronnen.md`.
 - **Hoog-meldingen als vorm**: heeft de publicatie in de metadata een vlak of lijn
   (gebiedsmarkering), dan tekent de kaart die vorm in de klassekleur (rood, deels
   doorzichtig) in plaats van een stip, met dezelfde popup en hetzelfde detailpaneel.
@@ -221,6 +233,9 @@ python scripts/build_scope.py --uit-database   # zoekgebied opnieuw bepalen → 
 | `scripts/sru.py`, `scripts/classify.py`, `scripts/geo.py`, `scripts/supa.py` | hulpmodules |
 | `scripts/build_scope.py` | zoekgebied bepalen uit de assets (PDOK-grenzen) |
 | `scripts/load_assets.py` | assets laden in `public.assets` |
+| `assets/attendering.js` | attenderingsmail (test): voorbeeld, kaart-PNG, `.eml` |
+| `config/bevoegd_gezag_contact.json`, `scripts/build_bevoegd_gezag.py` | algemene contactadressen bevoegd gezag (ROO, CC-0) |
+| `config/attendering_bronnen.md` | bronnen (Stedin, Kadaster, CROW 500) voor de mailtekst |
 | `sql/001_schema_documentatie.sql` | kopie van het bestaande schema (niet opnieuw uitvoeren) |
 | `sql/002_sync_rpc.sql` | **eenmalig uitvoeren**: RPC-wrapper voor de Action |
 | `sql/003_optioneel_qgis_leesrol.sql` | optioneel: alleen-lezen-rol voor QGIS |
