@@ -9,6 +9,270 @@
     "coordinates": [
      [
       [
+       5.273703,
+       52.064951
+      ],
+      [
+       5.271622,
+       52.066374
+      ],
+      [
+       5.274597,
+       52.068165
+      ],
+      [
+       5.273498,
+       52.068695
+      ],
+      [
+       5.27064,
+       52.066977
+      ],
+      [
+       5.268206,
+       52.068581
+      ],
+      [
+       5.269967,
+       52.06961
+      ],
+      [
+       5.269769,
+       52.070467
+      ],
+      [
+       5.268828,
+       52.070466
+      ],
+      [
+       5.269046,
+       52.069609
+      ],
+      [
+       5.267833,
+       52.068822
+      ],
+      [
+       5.266989,
+       52.069196
+      ],
+      [
+       5.267576,
+       52.069474
+      ],
+      [
+       5.267105,
+       52.0698
+      ],
+      [
+       5.266459,
+       52.069498
+      ],
+      [
+       5.265261,
+       52.070245
+      ],
+      [
+       5.26485,
+       52.069931
+      ],
+      [
+       5.27007,
+       52.066857
+      ],
+      [
+       5.27325,
+       52.064759
+      ],
+      [
+       5.273703,
+       52.064951
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-581432",
+    "datum": "2026-12-14",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Zeist",
+    "type": "andere melding",
+    "titel": "Kennisgeving melding milieubelastende activiteit -Arnhemsebovenweg Driebergen-Rijsenburg",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit -Arnhemsebovenweg Driebergen-Rijsenburg",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-581432.html",
+    "uitgever": "Zeist",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-14",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.866411,
+       51.831656
+      ],
+      [
+       4.866634,
+       51.831664
+      ],
+      [
+       4.866637,
+       51.831667
+      ],
+      [
+       4.866509,
+       51.831667
+      ],
+      [
+       4.866411,
+       51.831656
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-44645",
+    "datum": "2026-12-14",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsvergunning",
+    "titel": "Besluit omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen (reguliere procedure)",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Besluit omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen (reguliere procedure)",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-44645.html",
+    "uitgever": "Ministerie van Infrastructuur en Waterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 18.6,
+    "eerst_gezien": "2026-12-14",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.804444,
+       52.026602
+      ],
+      [
+       4.809969,
+       52.027735
+      ],
+      [
+       4.804175,
+       52.038594
+      ],
+      [
+       4.803636,
+       52.038373
+      ],
+      [
+       4.80934,
+       52.027901
+      ],
+      [
+       4.804175,
+       52.026933
+      ],
+      [
+       4.804444,
+       52.026602
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-32920",
+    "datum": "2026-12-14",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap De Stichtse Rijnlanden",
+    "type": "omgevingsvergunning",
+    "titel": "Hoogheemraadschap De Stichtse Rijnlanden – Verleende omgevingsvergunning voor het plaatsen van een stalen damwand langs de Dubbele Wiericke in de regionale waterkering nabij Hogebrug in Driebruggen (code HDSR772830)",
+    "locatie": "",
+    "toelichting": "Hoogheemraadschap De Stichtse Rijnlanden – Verleende omgevingsvergunning voor het plaatsen van een stalen damwand langs de Dubbele Wiericke in de regionale waterkering nabij Hogebrug in Driebruggen (code HDSR772830)",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-32920.html",
+    "uitgever": "Hoogheemraadschap De Stichtse Rijnlanden",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 77.1,
+    "eerst_gezien": "2026-12-14",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.858325,
+       51.825425
+      ],
+      [
+       4.858319,
+       51.830137
+      ],
+      [
+       4.862681,
+       51.830171
+      ],
+      [
+       4.862731,
+       51.825868
+      ],
+      [
+       4.858325,
+       51.825425
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-32985",
+    "datum": "2026-12-14",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Waterschap Rivierenland",
+    "type": "andere beschikking",
+    "titel": "Waterschap Rivierenland - aanvraag omgevingsvergunning voor het uitvoeren van (hand)boringen en sonderingen in het projectgebied ter plaatse van Parallelweg 108T-1 te Hardinxveld-Giessendam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "aanvraag omgevingsvergunning voor het uitvoeren van (hand)boringen en sonderingen in het projectgebied ter plaatse van Parallelweg 108T-1 te Hardinxveld-Giessendam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-32985.html",
+    "uitgever": "Waterschap Rivierenland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 49.4,
+    "eerst_gezien": "2026-12-14",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        4.360181,
        51.996825
       ],
