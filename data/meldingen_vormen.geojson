@@ -9,6 +9,200 @@
     "coordinates": [
      [
       [
+       5.209405,
+       52.087346
+      ],
+      [
+       5.209855,
+       52.087552
+      ],
+      [
+       5.21048,
+       52.088363
+      ],
+      [
+       5.211303,
+       52.0884
+      ],
+      [
+       5.213287,
+       52.087666
+      ],
+      [
+       5.2144,
+       52.088779
+      ],
+      [
+       5.214712,
+       52.089311
+      ],
+      [
+       5.217595,
+       52.089267
+      ],
+      [
+       5.220378,
+       52.089658
+      ],
+      [
+       5.220593,
+       52.089972
+      ],
+      [
+       5.220572,
+       52.090274
+      ],
+      [
+       5.221058,
+       52.090914
+      ],
+      [
+       5.222968,
+       52.092544
+      ],
+      [
+       5.223396,
+       52.093619
+      ],
+      [
+       5.224627,
+       52.09466
+      ],
+      [
+       5.225978,
+       52.095399
+      ],
+      [
+       5.226646,
+       52.094977
+      ],
+      [
+       5.223886,
+       52.093608
+      ],
+      [
+       5.22342,
+       52.092254
+      ],
+      [
+       5.221192,
+       52.090258
+      ],
+      [
+       5.221017,
+       52.089714
+      ],
+      [
+       5.220607,
+       52.089327
+      ],
+      [
+       5.217322,
+       52.088957
+      ],
+      [
+       5.215165,
+       52.08905
+      ],
+      [
+       5.213504,
+       52.087344
+      ],
+      [
+       5.21105,
+       52.088126
+      ],
+      [
+       5.210542,
+       52.087751
+      ],
+      [
+       5.210014,
+       52.087182
+      ],
+      [
+       5.209405,
+       52.087346
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-582009",
+    "datum": "2026-12-15",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Zeist",
+    "type": "andere melding",
+    "titel": "Kennisgeving melding milieubelastende activiteit - Kwikstaartlaan, Sniplaan, Noordweg Zeist",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kwikstaartlaan, Sniplaan, Noordweg Zeist",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-582009.html",
+    "uitgever": "Zeist",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 40.8,
+    "eerst_gezien": "2026-12-16",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.348781,
+       52.081778
+      ],
+      [
+       4.34886,
+       52.081754
+      ],
+      [
+       4.348801,
+       52.081695
+      ],
+      [
+       4.348725,
+       52.081718
+      ],
+      [
+       4.348781,
+       52.081778
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-583238",
+    "datum": "2026-12-15",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, op het terrein Loolaan ongenummerd",
+    "locatie": "op het terrein Loolaan ongenummerd",
+    "toelichting": "Aangevraagd, op het terrein Loolaan ongenummerd",
+    "waarom": "Graafwerk door netbeheerder: vrijwel zeker werk aan kabels/leidingen. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé, uitvoeringsdatum en soort kabel/leiding.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-583238.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 82.8,
+    "eerst_gezien": "2026-12-16",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        5.273703,
        52.064951
       ],
