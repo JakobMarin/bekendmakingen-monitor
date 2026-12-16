@@ -9,6 +9,168 @@
     "coordinates": [
      [
       [
+       4.411921,
+       51.918864
+      ],
+      [
+       4.412139,
+       51.920181
+      ],
+      [
+       4.412905,
+       51.920093
+      ],
+      [
+       4.412932,
+       51.920233
+      ],
+      [
+       4.412312,
+       51.920383
+      ],
+      [
+       4.412913,
+       51.920848
+      ],
+      [
+       4.412465,
+       51.920928
+      ],
+      [
+       4.411992,
+       51.920206
+      ],
+      [
+       4.41184,
+       51.919896
+      ],
+      [
+       4.411845,
+       51.919696
+      ],
+      [
+       4.411521,
+       51.919719
+      ],
+      [
+       4.411064,
+       51.919934
+      ],
+      [
+       4.41098,
+       51.919851
+      ],
+      [
+       4.411536,
+       51.919587
+      ],
+      [
+       4.411855,
+       51.919522
+      ],
+      [
+       4.411762,
+       51.918876
+      ],
+      [
+       4.411921,
+       51.918864
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-580308",
+    "datum": "2026-12-16",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Schiedam",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning Celsiusstraat en Spoorstraat Schiedam",
+    "locatie": "Celsiusstraat en Spoorstraat Schiedam",
+    "toelichting": "Omgevingsvergunning Celsiusstraat en Spoorstraat Schiedam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-580308.html",
+    "uitgever": "Schiedam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 70.0,
+    "eerst_gezien": "2026-12-16",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.408311,
+       51.923719
+      ],
+      [
+       4.411455,
+       51.922611
+      ],
+      [
+       4.413532,
+       51.922314
+      ],
+      [
+       4.417418,
+       51.92239
+      ],
+      [
+       4.417586,
+       51.920735
+      ],
+      [
+       4.41388,
+       51.921067
+      ],
+      [
+       4.410691,
+       51.921753
+      ],
+      [
+       4.4073,
+       51.922674
+      ],
+      [
+       4.408311,
+       51.923719
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-21585",
+    "datum": "2026-12-16",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Provinciaal blad Zuid-Holland",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving beschikking omgevingsvergunning, Parallelweg te Schiedam",
+    "locatie": "",
+    "toelichting": "Kennisgeving beschikking omgevingsvergunning, Parallelweg te Schiedam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-21585.html",
+    "uitgever": "Zuid-Holland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-16",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        5.209405,
        52.087346
       ],
