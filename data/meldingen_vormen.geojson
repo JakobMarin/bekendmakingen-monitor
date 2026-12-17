@@ -5,6 +5,258 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       5.00521,
+       52.056069
+      ],
+      [
+       5.008352,
+       52.056201
+      ],
+      [
+       5.008436,
+       52.056902
+      ],
+      [
+       5.008232,
+       52.056975
+      ]
+     ],
+     [
+      [
+       5.008268,
+       52.057042
+      ],
+      [
+       5.008244,
+       52.057005
+      ],
+      [
+       5.008472,
+       52.056924
+      ],
+      [
+       5.008484,
+       52.056673
+      ],
+      [
+       5.008819,
+       52.056681
+      ],
+      [
+       5.008807,
+       52.056386
+      ],
+      [
+       5.009767,
+       52.056393
+      ],
+      [
+       5.011901,
+       52.056157
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-587766",
+    "datum": "2026-12-17",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Montfoort",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning (reguliere procedure) voor het verwijderen en opnieuw aanleggen van een laagspanningskabel en mantelbuis op de locatie nabij Achthoven-Oost 13-15 en kadastrale percelen (LST00-F-671) en (LST00-F-858))",
+    "locatie": "",
+    "toelichting": "Verleende omgevingsvergunning (reguliere procedure) voor het verwijderen en opnieuw aanleggen van een laagspanningskabel en mantelbuis op de locatie nabij Achthoven-Oost 13-15 en kadastrale percelen (LST00-F-671) en (LST00-F-858))",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-587766.html",
+    "uitgever": "Montfoort",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-17",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       4.466659,
+       51.874004
+      ],
+      [
+       4.466886,
+       51.874976
+      ]
+     ],
+     [
+      [
+       4.466886,
+       51.874976
+      ],
+      [
+       4.466899,
+       51.875021
+      ]
+     ],
+     [
+      [
+       4.466886,
+       51.874976
+      ],
+      [
+       4.466784,
+       51.874984
+      ]
+     ],
+     [
+      [
+       4.466784,
+       51.874984
+      ],
+      [
+       4.466744,
+       51.874786
+      ]
+     ],
+     [
+      [
+       4.466744,
+       51.874786
+      ],
+      [
+       4.466886,
+       51.874976
+      ]
+     ],
+     [
+      [
+       4.466784,
+       51.874984
+      ],
+      [
+       4.466797,
+       51.875029
+      ]
+     ],
+     [
+      [
+       4.463509,
+       51.865449
+      ],
+      [
+       4.463559,
+       51.866555
+      ],
+      [
+       4.46441,
+       51.867523
+      ]
+     ],
+     [
+      [
+       4.46441,
+       51.867523
+      ],
+      [
+       4.465207,
+       51.868293
+      ],
+      [
+       4.465281,
+       51.869678
+      ],
+      [
+       4.466516,
+       51.873886
+      ]
+     ],
+     [
+      [
+       4.466516,
+       51.873886
+      ],
+      [
+       4.466744,
+       51.874786
+      ]
+     ],
+     [
+      [
+       4.466711,
+       51.874993
+      ],
+      [
+       4.466516,
+       51.873886
+      ]
+     ],
+     [
+      [
+       4.463451,
+       51.86543
+      ],
+      [
+       4.463502,
+       51.866509
+      ],
+      [
+       4.464323,
+       51.86754
+      ]
+     ],
+     [
+      [
+       4.464323,
+       51.86754
+      ],
+      [
+       4.46441,
+       51.867523
+      ]
+     ],
+     [
+      [
+       4.463868,
+       51.867743
+      ],
+      [
+       4.464323,
+       51.86754
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-589351",
+    "datum": "2026-12-17",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "andere melding",
+    "titel": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM BURGHSLUISSINGEL, KRABBENDIJKESTRAAT TE ROTTERDAM",
+    "locatie": "Krabbendijkestraat, Rotterdam",
+    "toelichting": "KENNISGEVING OMGEVINGSWET GRAVEN IN BODEM BURGHSLUISSINGEL, KRABBENDIJKESTRAAT TE ROTTERDAM",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-589351.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-17",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
