@@ -5,6 +5,253 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.271282,
+       52.067213
+      ],
+      [
+       5.270657,
+       52.066908
+      ],
+      [
+       5.27034,
+       52.067109
+      ],
+      [
+       5.270657,
+       52.066903
+      ],
+      [
+       5.271282,
+       52.067213
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-591792",
+    "datum": "2026-12-18",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Utrechtse Heuvelrug",
+    "type": "omgevingsvergunning",
+    "titel": "Gemeente Utrechtse Heuvelrug, ingediende aanvraag omgevingsvergunning - Arnhemsebovenweg t.h.v. nr. 13, 3971MA Driebergen-Rijsenburg, vervangen middenspanningsruimte, vervangen kabels (RX2026-00003222, 16 december 2026)",
+    "locatie": "Arnhemsebovenweg t.h.v. nr. 13, 3971MA Driebergen-Rijsenburg",
+    "toelichting": "Arnhemsebovenweg t.h.v. nr. 13, 3971MA Driebergen-Rijsenburg, vervangen middenspanningsruimte, vervangen kabels (RX2026-00003222, 16 december 2026)",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591792.html",
+    "uitgever": "Utrechtse Heuvelrug",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 3.0,
+    "eerst_gezien": "2026-12-18",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.287486,
+       52.081607
+      ],
+      [
+       4.28807,
+       52.081837
+      ],
+      [
+       4.292517,
+       52.078509
+      ],
+      [
+       4.292102,
+       52.078296
+      ],
+      [
+       4.287486,
+       52.081607
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-591876",
+    "datum": "2026-12-18",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Koningin Emmakade en omgeving",
+    "locatie": "Koningin Emmakade en omgeving",
+    "toelichting": "Aangevraagd, Koningin Emmakade en omgeving",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591876.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-18",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.741165,
+       52.06978
+      ],
+      [
+       4.74059,
+       52.069724
+      ],
+      [
+       4.739456,
+       52.06854
+      ],
+      [
+       4.739886,
+       52.068429
+      ],
+      [
+       4.743764,
+       52.06799
+      ],
+      [
+       4.743881,
+       52.06833
+      ],
+      [
+       4.743522,
+       52.068615
+      ],
+      [
+       4.741165,
+       52.06978
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-45393",
+    "datum": "2026-12-18",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving vergunningaanvraag voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te Goudseweg/Nespad Bodegraven",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving vergunningaanvraag voor het -Andere activiteiten dan het leggen van kabels en leidingen in het beperkingengebied van een Rijksweg te Goudseweg/Nespad Bodegraven",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45393.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 3.2,
+    "eerst_gezien": "2026-12-18",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.984215,
+       51.983495
+      ],
+      [
+       3.985586,
+       51.982277
+      ],
+      [
+       3.984216,
+       51.983498
+      ],
+      [
+       3.984215,
+       51.983495
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-45463",
+    "datum": "2026-12-18",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aanvraag omgevingsvergunning beperkingengebiedactiviteit hoofdspoorwegen",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45463.html",
+    "uitgever": "Ministerie van Infrastructuur en Waterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-18",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.045689,
+      51.501582
+     ],
+     [
+      4.046637,
+      51.500544
+     ],
+     [
+      4.04676,
+      51.500531
+     ],
+     [
+      4.049285,
+      51.50104
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-33475",
+    "datum": "2026-12-18",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Waterschap Scheldestromen",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende vergunning voor het aanpassen van een glasvezelmodule, nabij Groeninx van Zoelenstraat 37 te Yerseke",
+    "locatie": "",
+    "toelichting": "Verleende vergunning voor het aanpassen van een glasvezelmodule, nabij Groeninx van Zoelenstraat 37 te Yerseke",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-33475.html",
+    "uitgever": "Waterschap Scheldestromen",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 4.5,
+    "eerst_gezien": "2026-12-18",
+    "vorm_type": "lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "MultiLineString",
     "coordinates": [
      [
