@@ -9,6 +9,144 @@
     "coordinates": [
      [
       [
+       4.489224,
+       52.067263
+      ],
+      [
+       4.490566,
+       52.066941
+      ],
+      [
+       4.490114,
+       52.06625
+      ],
+      [
+       4.488764,
+       52.066376
+      ],
+      [
+       4.488439,
+       52.066698
+      ],
+      [
+       4.489224,
+       52.067263
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-595499",
+    "datum": "2026-12-21",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Zoetermeer",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving besluit Omgevingsvergunning voor het kappen van 5 bomen en het verplaatsen van 3 bomen en het verwijderen van heesters in verband met de plaatsing van een transformatorstation op de locatie Zwaardslootseweg (Kadastraal ZTM00 C 6114) te Zoetermeer",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving besluit Omgevingsvergunning voor het kappen van 5 bomen en het verplaatsen van 3 bomen en het verwijderen van heesters in verband met de plaatsing van een transformatorstation op de locatie Zwaardslootseweg (Kadastraal ZTM00 C 6114) te Zoetermeer",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595499.html",
+    "uitgever": "Zoetermeer",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 12.2,
+    "eerst_gezien": "2026-12-21",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.225406,
+       51.899621
+      ],
+      [
+       4.225298,
+       51.899622
+      ],
+      [
+       4.225117,
+       51.8996
+      ],
+      [
+       4.225391,
+       51.899618
+      ],
+      [
+       4.225447,
+       51.899605
+      ],
+      [
+       4.225504,
+       51.899568
+      ],
+      [
+       4.225858,
+       51.898336
+      ],
+      [
+       4.225852,
+       51.898369
+      ],
+      [
+       4.225889,
+       51.898375
+      ],
+      [
+       4.22585,
+       51.898377
+      ],
+      [
+       4.225522,
+       51.899547
+      ],
+      [
+       4.225491,
+       51.899588
+      ],
+      [
+       4.225451,
+       51.899609
+      ],
+      [
+       4.225406,
+       51.899621
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "stcrt-2026-45635",
+    "datum": "2026-12-21",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Staatscourant",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg te Neckarweg 32, 3197 KX Botlek Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Kennisgeving melding voor het -Kabels en leidingen leggen in het beperkingengebied van een Rijksweg te Neckarweg 32, 3197 KX Botlek Rotterdam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45635.html",
+    "uitgever": "Rijkswaterstaat",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-21",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        5.271282,
        52.067213
       ],
