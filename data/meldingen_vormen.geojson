@@ -9,6 +9,254 @@
     "coordinates": [
      [
       [
+       4.264838,
+       52.058551
+      ],
+      [
+       4.265813,
+       52.057652
+      ],
+      [
+       4.272989,
+       52.061778
+      ],
+      [
+       4.270995,
+       52.062186
+      ],
+      [
+       4.264838,
+       52.058551
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596774",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596774.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 21.6,
+    "eerst_gezien": "2026-12-22",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.265717,
+       52.057736
+      ],
+      [
+       4.273353,
+       52.061996
+      ],
+      [
+       4.270988,
+       52.062268
+      ],
+      [
+       4.264387,
+       52.058634
+      ],
+      [
+       4.265717,
+       52.057736
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597201",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597201.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 3.5,
+    "eerst_gezien": "2026-12-22",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.310923,
+       51.870222
+      ],
+      [
+       4.311034,
+       51.870231
+      ],
+      [
+       4.31097,
+       51.870417
+      ],
+      [
+       4.310877,
+       51.870406
+      ],
+      [
+       4.310923,
+       51.870222
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597813",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning, nabij Botlekweg 117 3197KA Botlek Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verleende omgevingsvergunning, nabij Botlekweg 117 3197KA Botlek Rotterdam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597813.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 1.5,
+    "eerst_gezien": "2026-12-22",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.803972,
+       51.936214
+      ],
+      [
+       4.80326,
+       51.936088
+      ],
+      [
+       4.803693,
+       51.936174
+      ],
+      [
+       4.803452,
+       51.937968
+      ],
+      [
+       4.819759,
+       51.942222
+      ],
+      [
+       4.820108,
+       51.940328
+      ],
+      [
+       4.815186,
+       51.938911
+      ],
+      [
+       4.815287,
+       51.939031
+      ],
+      [
+       4.811715,
+       51.938018
+      ],
+      [
+       4.811817,
+       51.937178
+      ],
+      [
+       4.812303,
+       51.935476
+      ],
+      [
+       4.810908,
+       51.935284
+      ],
+      [
+       4.810576,
+       51.935187
+      ],
+      [
+       4.810527,
+       51.935476
+      ],
+      [
+       4.809998,
+       51.937273
+      ],
+      [
+       4.805058,
+       51.936405
+      ],
+      [
+       4.803991,
+       51.936146
+      ],
+      [
+       4.803972,
+       51.936214
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-33788",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het lozen op oppervlaktewater nabij Provincialeweg 11 en 4 in Bergambacht",
+    "locatie": "Provincialeweg 11a, Bergambacht",
+    "toelichting": "Aanvraag vergunning voor het lozen op oppervlaktewater nabij Provincialeweg 11 en 4 in Bergambacht",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-33788.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        4.489224,
        52.067263
       ],

@@ -7,6 +7,146 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     4.2658125,
+     52.0576517
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596774",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596774.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 21.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2643865,
+     52.0586344
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597201",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "locatie": "",
+    "toelichting": "Kennisgeving melding milieubelastende activiteit(en), Wormerveerstraat te Den Haag",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597201.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 3.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3109197,
+     51.8702352
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597813",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning, nabij Botlekweg 117 3197KA Botlek Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verleende omgevingsvergunning, nabij Botlekweg 117 3197KA Botlek Rotterdam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597813.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 1.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3122324,
+     52.0837819
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597909",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "andere vergunning",
+    "titel": "APV Vergunning - Besluiten, Kazernestraat 64 A, 2514 CV 's-Gravenhage",
+    "locatie": "Kazernestraat 64 A te 's-Gravenhage",
+    "toelichting": "Besluiten, Kazernestraat 64 A, 2514 CV 's-Gravenhage",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597909.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 4.2,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8124066,
+     51.9403045
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-33788",
+    "datum": "2026-12-22",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het lozen op oppervlaktewater nabij Provincialeweg 11 en 4 in Bergambacht",
+    "locatie": "Provincialeweg 11a, Bergambacht",
+    "toelichting": "Aanvraag vergunning voor het lozen op oppervlaktewater nabij Provincialeweg 11 en 4 in Bergambacht",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-33788.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      4.4897888,
      52.0662804
     ]
@@ -8288,6 +8428,62 @@
     "binnen_buffer_100m": true,
     "afstand_tot_asset_m": 68.1,
     "eerst_gezien": "2026-11-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4656878,
+     51.891632
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596906",
+    "datum": "2026-12-22",
+    "inschatting": "middel",
+    "relevantie_score": 2,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning (kappen), Frans Bekkerstraat 98A 3082TX Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verleende omgevingsvergunning (kappen), Frans Bekkerstraat 98A 3082TX Rotterdam",
+    "waarom": "Mogelijk grondwerk (bouw, sloop of herinrichting), maar zonder details over diepte of tracé. (automatische inschatting)",
+    "ontbreekt": "Omvang en diepte van het grondwerk.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596906.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 20.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4880888,
+     51.9213942
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597195",
+    "datum": "2026-12-22",
+    "inschatting": "middel",
+    "relevantie_score": 2,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Botersloot 537 3011HE Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Botersloot 537 3011HE Rotterdam",
+    "waarom": "Mogelijk grondwerk (bouw, sloop of herinrichting), maar zonder details over diepte of tracé. (automatische inschatting)",
+    "ontbreekt": "Omvang en diepte van het grondwerk.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597195.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 16.9,
+    "eerst_gezien": "2026-12-22"
    }
   },
   {
@@ -16828,6 +17024,706 @@
     "binnen_buffer_100m": true,
     "afstand_tot_asset_m": 75.1,
     "eerst_gezien": "2026-11-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.273509,
+     52.0863909
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-595935",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aanvraag gedeeltelijk vergunningsvrij voor de ‘Bouwactiviteit (omgevingsplan)’, Van Boetzelaerlaan 13, 2581 AA 's-Gravenhage",
+    "locatie": "Omgevingsvergunning",
+    "toelichting": "Aanvraag gedeeltelijk vergunningsvrij voor de ‘Bouwactiviteit (omgevingsplan)’, Van Boetzelaerlaan 13, 2581 AA 's-Gravenhage",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595935.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 2.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2720595,
+     52.0606915
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596002",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Utrechtse Heuvelrug",
+    "type": "omgevingsvergunning",
+    "titel": "Gemeente Utrechtse Heuvelrug, ingediende aanvraag omgevingsvergunning - Loolaan 16, 3971PN Driebergen-Rijsenburg, het kappen van een naaldboom en een conifeer (RX2026-00003235, 17 december 2026)",
+    "locatie": "Loolaan 16, 3971PN Driebergen-Rijsenburg",
+    "toelichting": "Loolaan 16, 3971PN Driebergen-Rijsenburg, het kappen van een naaldboom en een conifeer (RX2026-00003235, 17 december 2026)",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596002.html",
+    "uitgever": "Utrechtse Heuvelrug",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 48.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2823826,
+     52.0777684
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596135",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "andere beschikking",
+    "titel": "Kadastrale woningsplitsing - Beschikking Verleend, Regentesselaan 95, 2562 CR 's-Gravenhage, Regentesselaan 93, 2562 CR 's-Gravenhage, Regentesselaan 93 A, 2562 CR 's-Gravenhage, Regentesselaan 93 C,",
+    "locatie": "Regentesselaan 95 te 's-Gravenhage",
+    "toelichting": "Beschikking Verleend, Regentesselaan 95, 2562 CR 's-Gravenhage, Regentesselaan 93, 2562 CR 's-Gravenhage, Regentesselaan 93 A, 2562 CR 's-Gravenhage, Regentesselaan 93 C,",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596135.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 14.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3068251,
+     52.0715516
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596152",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Meldingen - , Om-en-Bij 25, 2512 XL 's-Gravenhage",
+    "locatie": "Om-en-Bij 25 te 's-Gravenhage",
+    "toelichting": ", Om-en-Bij 25, 2512 XL 's-Gravenhage",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596152.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 73.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3153743,
+     52.0745571
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596174",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Wagenstraat 116, 2512 BA 's-Gravenhage",
+    "locatie": "Wagenstraat 116 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Wagenstraat 116, 2512 BA 's-Gravenhage",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596174.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 6.1,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3059172,
+     52.0593028
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596179",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Fruitweg 17, 2525 KE 's-Gravenhage",
+    "locatie": "Fruitweg 17 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Fruitweg 17, 2525 KE 's-Gravenhage",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596179.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 15.3,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4681628,
+     51.9361204
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596441",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende omgevingsvergunning, Insulindestraat 123A-01 3038JJ Rotterdam, Insulindestraat 123A-02 3038JJ Rotterdam, Insulindestraat 125B-01 3038JJ Rotterdam, Insulindestraat 125B-02 3038JJ Rotterdam, Insulindestraat 127A-01 3038JJ Rotterdam, Insulindestraat 127A-02 3038JJ Rotterdam, Insulindestraat 129B-01 3038JK Rotterdam, Insulindestraat 129B-02 3038JK Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verleende omgevingsvergunning, Insulindestraat 123A-01 3038JJ Rotterdam, Insulindestraat 123A-02 3038JJ Rotterdam, Insulindestraat 125B-01 3038JJ Rotterdam, Insulindestraat 125B-02 3038JJ Rotterdam, Insulindestraat 127A-01 3038JJ Rotterdam, Insulindestraat 127A-02 3038JJ Rotterdam, Insulindestraat 129B-01 3038JK Rotterdam, Insulindestraat 129B-02 3038JK Rotterdam",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596441.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 11.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4738836,
+     51.9545774
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596475",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Teldersweg 1-79 3052TB Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Teldersweg 1-79 3052TB Rotterdam",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596475.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 10.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3221211,
+     52.0746757
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596559",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "andere beschikking",
+    "titel": "Kadastrale woningsplitsing - Beschikking Verleend, Gouwestraat 3, 2515 SM 's-Gravenhage, Gouwestraat 3 A, 2515 SM 's-Gravenhage",
+    "locatie": "Gouwestraat 3 te 's-Gravenhage",
+    "toelichting": "Beschikking Verleend, Gouwestraat 3, 2515 SM 's-Gravenhage, Gouwestraat 3 A, 2515 SM 's-Gravenhage",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596559.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 25.4,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3246841,
+     52.0820072
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596595",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Anna van Buerenplein 214, 2595 DD 's-Gravenhage",
+    "locatie": "Anna van Buerenplein 214 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Anna van Buerenplein 214, 2595 DD 's-Gravenhage",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596595.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 89.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2580783,
+     52.0434256
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596646",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Meldingen - , Sterrenoord 56 tot en met 108",
+    "locatie": "Sterrenoord 56 tot en met 108",
+    "toelichting": ", Sterrenoord 56 tot en met 108",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596646.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 2.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2906347,
+     52.0680316
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596718",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Brandtstraat 19, 2572 CA 's-Gravenhage",
+    "locatie": "Brandtstraat 19 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Brandtstraat 19, 2572 CA 's-Gravenhage",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596718.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 17.1,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3363261,
+     51.9833469
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597128",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Delft",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag vergunning voor het aansluiten van een nieuw station voor de aanleg van een middenspanningsverbinding aan de kerkpolderweg 2625xx",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aanvraag vergunning voor het aansluiten van een nieuw station voor de aanleg van een middenspanningsverbinding aan de kerkpolderweg 2625xx",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597128.html",
+    "uitgever": "Delft",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4694775,
+     51.9511578
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597187",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Donkersingel 174 3052PN Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Donkersingel 174 3052PN Rotterdam",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597187.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 26.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1065258,
+     52.0378413
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597363",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Nieuwegein",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning, het realiseren van een vrijstaande woning, De Malapertweg 6B, 3439MJ Nieuwegein, Z2026-00002301",
+    "locatie": "De Malapertweg 6B, 3439MJ Nieuwegein",
+    "toelichting": "Omgevingsvergunning, het realiseren van een vrijstaande woning, De Malapertweg 6B, 3439MJ Nieuwegein, Z2026-00002301",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597363.html",
+    "uitgever": "Nieuwegein",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 94.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6946777,
+     52.0199712
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597432",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Gouda",
+    "type": "omgevingsvergunning",
+    "titel": "Besluit reguliere omgevingsvergunning Anna van Hensbeeksingel 75 t/m 159 en 170 t/m 248 in Gouda.",
+    "locatie": "Anna van Hensbeeksingel 75 t/m 159 en 170 t/m 248 in Gouda.",
+    "toelichting": "Besluit reguliere omgevingsvergunning Anna van Hensbeeksingel 75 t/m 159 en 170 t/m 248 in Gouda.",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597432.html",
+    "uitgever": "Gouda",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 57.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3451352,
+     52.0725525
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597507",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Leidschendam-Voorburg",
+    "type": "andere vergunning",
+    "titel": "Vergunning inrichten tijdelijke bouwplaats verleend voor het plaatsen van een bouwplaatsinrichting van 11 januari tot en met 11 februari 2027, Fransstraat 16, 2274 AX Voorburg - kenmerk 00002486649",
+    "locatie": "Fransstraat 16 te Voorburg",
+    "toelichting": "kenmerk 00002486649",
+    "waarom": "Zelf een tijdelijk obstakel, maar een bouwplaats wijst op een bouwproject ter plaatse. (automatische inschatting)",
+    "ontbreekt": "Welk bouwwerk er wordt uitgevoerd.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597507.html",
+    "uitgever": "Leidschendam-Voorburg",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 17.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2875657,
+     52.0466978
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597571",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, De Lannoystraat 127, 2533 XR 's-Gravenhage, De Lannoystraat 123, 2533 XR 's-Gravenhage, De Lannoystraat 51, 2533 XN 's-Gravenhage, De Lannoystraat 19, 2533 XM 's-Gra",
+    "locatie": "De Lannoystraat 127 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, De Lannoystraat 127, 2533 XR 's-Gravenhage, De Lannoystraat 123, 2533 XR 's-Gravenhage, De Lannoystraat 51, 2533 XN 's-Gravenhage, De Lannoystraat 19, 2533 XM 's-Gra",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597571.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3000546,
+     52.0825168
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597617",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning – Beschikking verleend in heroverweging, Piet Heinstraat 17, 2518 CB 's-Gravenhage",
+    "locatie": "",
+    "toelichting": "Omgevingsvergunning – Beschikking verleend in heroverweging, Piet Heinstraat 17, 2518 CB 's-Gravenhage",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597617.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 47.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4705477,
+     51.8884433
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598035",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Zwaluwstraat 2B, 3082MN Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Zwaluwstraat 2B, 3082MN Rotterdam",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598035.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 28.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4939128,
+     51.9223761
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598624",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Goudsewagenstraat 27A 3011RH Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Goudsewagenstraat 27A 3011RH Rotterdam",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598624.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 34.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.8711146,
+     51.4991795
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-603384",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Goes",
+    "type": "andere beschikking",
+    "titel": "Vestiging gemeentelijk voorkeursrecht te Goes",
+    "locatie": "Deltaweg, Goes",
+    "toelichting": "Vestiging gemeentelijk voorkeursrecht te Goes",
+    "waarom": "Klein of ondiep werk dat assets licht kan raken (bv. fundering, poeren of nieuwe aansluiting). (automatische inschatting)",
+    "ontbreekt": "Plek op het perceel en funderingswijze.",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-603384.html",
+    "uitgever": "Goes",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1087945,
+     51.9547741
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-22013",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Provinciaal blad Zuid-Holland",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving beschikking maatwerkvoorschrift(en), nabij de d’Arcyweg 11 te Europoort Rotterdam (gemeente Rotterdam)",
+    "locatie": "",
+    "toelichting": "Kennisgeving beschikking maatwerkvoorschrift(en), nabij de d’Arcyweg 11 te Europoort Rotterdam (gemeente Rotterdam)",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-22013.html",
+    "uitgever": "Zuid-Holland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 29.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1145571,
+     51.9415773
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-22023",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Provinciaal blad Zuid-Holland",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving toestemming voor het realiseren van een elektrahuisje ten behoeve van het project Porthos langs de Markweg in Rotterdam-Europoort",
+    "locatie": "Markweg, Europoort Rotterdam",
+    "toelichting": "Kennisgeving toestemming voor het realiseren van een elektrahuisje ten behoeve van het project Porthos langs de Markweg in Rotterdam-Europoort",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-22023.html",
+    "uitgever": "Zuid-Holland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1608192,
+     52.105681
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-22052",
+    "datum": "2026-12-22",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Provinciaal blad Utrecht",
+    "type": "omgevingsvergunning",
+    "titel": "Ontvangen aanvraag voor een omgevingsvergunning flora- en fauna-activiteit  - Voordorpse Veld aan de Blitse Rading in Utrecht",
+    "locatie": "Voordorpse Veld aan de Blitse Rading in Utrecht",
+    "toelichting": "Voordorpse Veld aan de Blitse Rading in Utrecht",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-22052.html",
+    "uitgever": "Utrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 38.0,
+    "eerst_gezien": "2026-12-22"
    }
   },
   {
@@ -46704,6 +47600,1070 @@
     "binnen_buffer_100m": true,
     "afstand_tot_asset_m": 9.8,
     "eerst_gezien": "2026-11-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.0759126,
+     51.7732413
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-580485",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Goeree-Overflakkee",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Provincialeweg 6, 3248LK Melissant",
+    "locatie": "Provincialeweg 6, 3248LK Melissant",
+    "toelichting": "de volgende onderdelen: • rijksmonumentenactiviteit met betrekking tot een gebouwd of aangelegd monument • afwijken van regels in het Omgevingsplan • Bouwactiviteit (omgevingsplan) Inzage Wilt u de vergunning met de bijbehorende stukken ontvangen of inzien? Bel de gemeente via 14 0187 of stuur een bericht naar info@goeree-overflakkee.",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-580485.html",
+    "uitgever": "Goeree-Overflakkee",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 91.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.37926,
+     52.1614741
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-595111",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Amersfoort",
+    "type": "verkeersbesluit of -mededeling",
+    "titel": "Verkeersbesluit gemeente Amersfoort, wijk: Eemkwartier het aanwijzen van een algemene gehandicaptenparkeerplaats op de Kleine Koppel ter hoogte van Oude Fabriekstraat 2",
+    "locatie": "",
+    "toelichting": "Verkeersbesluit gemeente Amersfoort, wijk: Eemkwartier het aanwijzen van een algemene gehandicaptenparkeerplaats op de Kleine Koppel ter hoogte van Oude Fabriekstraat 2",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595111.html",
+    "uitgever": "Amersfoort",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 22.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.962587,
+     51.828995
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-595316",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Gorinchem",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag vergunning voor het plaatsen van een dakkapel aan Krinkelwinkel 23a te Gorinchem",
+    "locatie": "",
+    "toelichting": "Aanvraag vergunning voor het plaatsen van een dakkapel aan Krinkelwinkel 23a te Gorinchem",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595316.html",
+    "uitgever": "Gorinchem",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 89.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2847586,
+     52.0986213
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-595979",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aanvraag gedeeltelijk vergunningsvrij voor de ‘Activiteit gemeentelijk monument’, Van Stolkweg 7A, 2585 JL 's-Gravenhage",
+    "locatie": "Omgevingsvergunning",
+    "toelichting": "Aanvraag gedeeltelijk vergunningsvrij voor de ‘Activiteit gemeentelijk monument’, Van Stolkweg 7A, 2585 JL 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595979.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 36.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4941962,
+     51.9237863
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596005",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "andere vergunning",
+    "titel": "Vergunning kamerverhuur Goudsesingel 40E",
+    "locatie": "",
+    "toelichting": "Vergunning kamerverhuur Goudsesingel 40E",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596005.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 86.1,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2281597,
+     51.8907358
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596012",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "andere vergunning",
+    "titel": "Kennisgeving verleende ontheffing geluidhinder Besluit bouwwerken leefomgeving | Neckarweg, 3197 KX Rotterdam [zaaknummer 869700-2026]",
+    "locatie": "Neckarweg, Botlek Rotterdam",
+    "toelichting": "Kennisgeving verleende ontheffing geluidhinder Besluit bouwwerken leefomgeving | Neckarweg, 3197 KX Rotterdam [zaaknummer 869700-2026]",
+    "waarom": "Geen aanwijzing voor grondroering gevonden in titel of tekst. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596012.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7888143,
+     51.8379404
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596248",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Sliedrecht",
+    "type": "omgevingsvergunning",
+    "titel": "Aanvraag omgevingsvergunning, Kweldamweg 8, 3364BC Sliedrecht",
+    "locatie": "Kweldamweg 8, 3364BC Sliedrecht",
+    "toelichting": "Aanvraag omgevingsvergunning, Kweldamweg 8, 3364BC Sliedrecht",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596248.html",
+    "uitgever": "Sliedrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2840181,
+     52.0824392
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596253",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking Verleend, 2e Schuytstraat 130 B, 2517 XK 's-Gravenhage",
+    "locatie": "2e Schuytstraat 130 B te 's-Gravenhage",
+    "toelichting": "Beschikking Verleend, 2e Schuytstraat 130 B, 2517 XK 's-Gravenhage",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596253.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 75.4,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2741719,
+     52.086719
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596478",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Van Loostraat 120, 2582 XH 's-Gravenhage",
+    "locatie": "Van Loostraat 120 te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Van Loostraat 120, 2582 XH 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596478.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 1.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5109173,
+     52.0481302
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596671",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Zoetermeer",
+    "type": "omgevingsvergunning",
+    "titel": "Ingediende aanvraag Omgevingsvergunning voor het plaatsen van vier nieuwe kunststof kozijnen in de voorgevel en één in de rechterzijgevel, inclusief het realiseren van de benodigde gevelopeningen, Industrieweg 88 2712LC Zoetermeer op 15-12-2026",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Ingediende aanvraag Omgevingsvergunning voor het plaatsen van vier nieuwe kunststof kozijnen in de voorgevel en één in de rechterzijgevel, inclusief het realiseren van de benodigde gevelopeningen, Industrieweg 88 2712LC Zoetermeer op 15-12-2026",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596671.html",
+    "uitgever": "Zoetermeer",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 87.3,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2835568,
+     52.070753
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-596872",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Loosduinseweg 673 C, 2571 AL 's-Gravenhage",
+    "locatie": "Loosduinseweg 673 C te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Loosduinseweg 673 C, 2571 AL 's-Gravenhage",
+    "waarom": "Reclame aan de gevel, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-596872.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 1.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2906347,
+     52.0680316
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597071",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Brandtstraat 19, 2572 CA 's-Gravenhage",
+    "locatie": "Brandtstraat 19 te 's-Gravenhage",
+    "toelichting": "Beschikking aanvraag buiten behandeling gesteld, Brandtstraat 19, 2572 CA 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597071.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 17.1,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2978061,
+     52.0565158
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597112",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Utrechtse Heuvelrug",
+    "type": "omgevingsvergunning",
+    "titel": "Gemeente Utrechtse Heuvelrug, verleende omgevingsvergunning - Arnhemsebovenweg 257, 3971MH Driebergen-Rijsenburg, het plaatsen van een warmtepomp op de achtergevel van het huis (RX2026-00002657, 18 december 2026)",
+    "locatie": "Arnhemsebovenweg 257, 3971MH Driebergen-Rijsenburg",
+    "toelichting": "Arnhemsebovenweg 257, 3971MH Driebergen-Rijsenburg, het plaatsen van een warmtepomp op de achtergevel van het huis (RX2026-00002657, 18 december 2026)",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597112.html",
+    "uitgever": "Utrechtse Heuvelrug",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 12.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2991503,
+     52.0669082
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597141",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Van der Vennestraat 20, 2525 CG 's-Gravenhage",
+    "locatie": "Van der Vennestraat 20 te 's-Gravenhage",
+    "toelichting": "Beschikking aanvraag buiten behandeling gesteld, Van der Vennestraat 20, 2525 CG 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597141.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 78.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.300153,
+     52.0821314
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597226",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking Geweigerd, Elandstraat 13 A, 2513 GL 's-Gravenhage",
+    "locatie": "Elandstraat 13 A te 's-Gravenhage",
+    "toelichting": "Beschikking Geweigerd, Elandstraat 13 A, 2513 GL 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597226.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 8.4,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3265188,
+     52.0364506
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597267",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rijswijk",
+    "type": "omgevingsvergunning",
+    "titel": "Publicatie Verlengen beslistermijn - Kessler Park 1 - Sierra Hal",
+    "locatie": "Kessler Park 1 - Sierra Hal",
+    "toelichting": "Kessler Park 1 - Sierra Hal",
+    "waarom": "Beleid/regelgeving zonder fysieke uitvoering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597267.html",
+    "uitgever": "Rijswijk",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 35.8,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2737108,
+     52.0902069
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597284",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking geweigerd, Van Slingelandtstraat 54, 2582 XS 's-Gravenhage",
+    "locatie": "Van Slingelandtstraat 54 te 's-Gravenhage",
+    "toelichting": "Beschikking geweigerd, Van Slingelandtstraat 54, 2582 XS 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597284.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 62.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1718055,
+     51.7514906
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597317",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Goeree-Overflakkee",
+    "type": "evenementenvergunning",
+    "titel": "Verleende evenementenvergunning - Middelharnis, Landbouwweg 1 (start-/finishlocatie) - GO Tulpentocht",
+    "locatie": "Verleende evenementenvergunning",
+    "toelichting": "Middelharnis, Landbouwweg 1 (start-/finishlocatie) - GO Tulpentocht",
+    "waarom": "Evenement/horeca, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597317.html",
+    "uitgever": "Goeree-Overflakkee",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 64.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2821792,
+     52.104172
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597377",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Aangevraagd, Vijzelstraat 121 A, 2584 GK 's-Gravenhage, Vijzelstraat 121 C, 2584 GK 's-Gravenhage, Vijzelstraat 121 B, 2584 GK 's-Gravenhage",
+    "locatie": "Vijzelstraat 121 A te 's-Gravenhage",
+    "toelichting": "Aangevraagd, Vijzelstraat 121 A, 2584 GK 's-Gravenhage, Vijzelstraat 121 C, 2584 GK 's-Gravenhage, Vijzelstraat 121 B, 2584 GK 's-Gravenhage",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597377.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 5.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2961225,
+     52.0809377
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597472",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking geweigerd, Zoutmanstraat 4, 2518 GP 's-Gravenhage",
+    "locatie": "Zoutmanstraat 4 te 's-Gravenhage",
+    "toelichting": "Beschikking geweigerd, Zoutmanstraat 4, 2518 GP 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597472.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 60.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4466129,
+     52.0050885
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597529",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Pijnacker-Nootdorp",
+    "type": "omgevingsvergunning",
+    "titel": "Verleende BOPA omgevingsvergunning: 2026120701623, het wijzigen van het gebruik van een gebouw, Schapengras 5, 2642 LM Pijnacker",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Verleende BOPA omgevingsvergunning: 2026120701623, het wijzigen van het gebruik van een gebouw, Schapengras 5, 2642 LM Pijnacker",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597529.html",
+    "uitgever": "Pijnacker-Nootdorp",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 68.3,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0311084,
+     52.1287579
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597536",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Stichtse Vecht",
+    "type": "omgevingsvergunning",
+    "titel": "Gemeente Stichtse Vecht - ontvangst Aanvraag omgevingsvergunning Bloemstede 409-486 te Maarssen - het realiseren van gevelwijzigingen in het woonblok",
+    "locatie": "Bloemstede 409-486 te Maarssen",
+    "toelichting": "ontvangst Aanvraag omgevingsvergunning Bloemstede 409-486 te Maarssen - het realiseren van gevelwijzigingen in het woonblok",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597536.html",
+    "uitgever": "Stichtse Vecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 63.5,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7553872,
+     52.0006983
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597766",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Krimpenerwaard",
+    "type": "exploitatievergunning",
+    "titel": "Kennisgeving ontvangst aanvraag voor een vergunning  voor het exploiteren van openbare inrichting Camping Streefland op de locatie Provincialeweg West 27, 2851 EJ Haastrecht",
+    "locatie": "Provincialeweg West 27 te Haastrecht",
+    "toelichting": "Kennisgeving ontvangst aanvraag voor een vergunning  voor het exploiteren van openbare inrichting Camping Streefland op de locatie Provincialeweg West 27, 2851 EJ Haastrecht",
+    "waarom": "Evenement/horeca, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597766.html",
+    "uitgever": "Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 23.4,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7451501,
+     52.014116
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597789",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Gouda",
+    "type": "andere melding",
+    "titel": "Melding milieubelastende activiteit (bodem) Beethovenhof, Gouda",
+    "locatie": "Beethovenhof, Gouda",
+    "toelichting": "Melding milieubelastende activiteit (bodem) Beethovenhof, Gouda",
+    "waarom": "Geen aanwijzing voor grondroering gevonden in titel of tekst. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597789.html",
+    "uitgever": "Gouda",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 41.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.4101513,
+     52.1754871
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597840",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Amersfoort",
+    "type": "verkeersbesluit of -mededeling",
+    "titel": "Besluit tot onttrekking aan de openbaarheid van een deel van de Netwerklaan, ter hoogte van Netwerklaan 242 en Netwerklaan 500 Amersfoort",
+    "locatie": "",
+    "toelichting": "Besluit tot onttrekking aan de openbaarheid van een deel van de Netwerklaan, ter hoogte van Netwerklaan 242 en Netwerklaan 500 Amersfoort",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597840.html",
+    "uitgever": "Amersfoort",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 39.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2781074,
+     52.0773796
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597901",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Beeklaan 360, 2562 BG 's-Gravenhage",
+    "locatie": "Beeklaan 360 te 's-Gravenhage",
+    "toelichting": "Beschikking Verleend, Beeklaan 360, 2562 BG 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597901.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 94.2,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3194438,
+     52.0760284
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597903",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsmelding",
+    "titel": "Publicatie parkeerbeugels Lamgroen ter hoogte van nummer 7",
+    "locatie": "Lamgroen 7 te 's-Gravenhage",
+    "toelichting": "Publicatie parkeerbeugels Lamgroen ter hoogte van nummer 7",
+    "waarom": "Beleid/regelgeving zonder fysieke uitvoering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597903.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 71.2,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3088948,
+     52.0738407
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597904",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "andere vergunning",
+    "titel": "APV Vergunning - Besluiten, Herderinnestraat 11, 2512 CZ 's-Gravenhage",
+    "locatie": "Herderinnestraat 11 te 's-Gravenhage",
+    "toelichting": "Besluiten, Herderinnestraat 11, 2512 CZ 's-Gravenhage",
+    "waarom": "Beleid/regelgeving zonder fysieke uitvoering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597904.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 45.1,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3367492,
+     52.0755527
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-597908",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Beschikking Verleend, nabij de gemeentegrens Den Haag-Voorburg aan de Von Geusaustraat t.h.v. 191-195",
+    "locatie": "nabij de gemeentegrens Den Haag-Voorburg aan de Von Geusaustraat t.h.v. 191-195",
+    "toelichting": "Beschikking Verleend, nabij de gemeentegrens Den Haag-Voorburg aan de Von Geusaustraat t.h.v. 191-195",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-597908.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.273509,
+     52.0863909
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598007",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "titel": "Omgevingsvergunning - Verlengen behandeltermijn, Van Boetzelaerlaan 13, 2581 AA 's-Gravenhage",
+    "locatie": "Van Boetzelaerlaan 13 te 's-Gravenhage",
+    "toelichting": "Verlengen behandeltermijn, Van Boetzelaerlaan 13, 2581 AA 's-Gravenhage",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598007.html",
+    "uitgever": "'s-Gravenhage",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 2.0,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4650541,
+     51.8912036
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598029",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Verboomstraat 22B, 3082JN Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Verboomstraat 22B, 3082JN Rotterdam",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598029.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 78.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4705158,
+     51.8882621
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598039",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Zwaluwstraat 14A 3082MN Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Zwaluwstraat 14A 3082MN Rotterdam",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598039.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 49.2,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4704739,
+     51.8880796
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598045",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Zwaluwstraat 18B, 3082MP Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Zwaluwstraat 18B, 3082MP Rotterdam",
+    "waarom": "Puur bouwkundige wijziging aan bestaand pand, geen grondroering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598045.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 69.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6478669,
+     51.7856854
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-598677",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Dordrecht",
+    "type": "andere vergunning",
+    "titel": "Aanvraag vergunning tijdelijk gebruik openbare ruimte voor het plaatsen van Grond depot op de Mijlweg 81te Dordrecht, vanaf 4 januari 2027 t/m 2 april 2027, zaaknummer 2026-0148525",
+    "locatie": "",
+    "toelichting": "Aanvraag vergunning tijdelijk gebruik openbare ruimte voor het plaatsen van Grond depot op de Mijlweg 81te Dordrecht, vanaf 4 januari 2027 t/m 2 april 2027, zaaknummer 2026-0148525",
+    "waarom": "Tijdelijk obstakel op de openbare weg, geen graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598677.html",
+    "uitgever": "Dordrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 22.7,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3585665,
+     52.0118906
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-21995",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Provinciaal blad Utrecht",
+    "type": "omgevingsvergunning",
+    "titel": "Bekendmaking besluit omgevingsvergunning voor carbid schieten met melkbussen in stiltegebied Overlangbroek op de locatie Gooyerdijk 17 te Langbroek",
+    "locatie": "",
+    "toelichting": "Bekendmaking besluit omgevingsvergunning voor carbid schieten met melkbussen in stiltegebied Overlangbroek op de locatie Gooyerdijk 17 te Langbroek",
+    "waarom": "Beleid/regelgeving zonder fysieke uitvoering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-21995.html",
+    "uitgever": "Utrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 54.4,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3185938,
+     51.8833
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-22018",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Provinciaal blad Zuid-Holland",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving aanvraag vergunning voor het renoveren van TP 29, T938 en T939 aan de Oude Maasweg 6 te Rotterdam-Botlek",
+    "locatie": "",
+    "toelichting": "Kennisgeving aanvraag vergunning voor het renoveren van TP 29, T938 en T939 aan de Oude Maasweg 6 te Rotterdam-Botlek",
+    "waarom": "Bouwkundig, planologisch of verkeersbesluit zonder genoemd graafwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-22018.html",
+    "uitgever": "Zuid-Holland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 31.6,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5181595,
+     51.9539939
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-33768",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het uitvoeren van grondboringen nabij Bergse Linker Rottekade 279 in Rotterdam",
+    "locatie": "Bergse Linker Rottekade 279, 3056LJ Rotterdam",
+    "toelichting": "Aanvraag vergunning voor het uitvoeren van grondboringen nabij Bergse Linker Rottekade 279 in Rotterdam",
+    "waarom": "Geen aanwijzing voor grondroering gevonden in titel of tekst. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-33768.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 80.9,
+    "eerst_gezien": "2026-12-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5159607,
+     51.9535699
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-33800",
+    "datum": "2026-12-22",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het innemen van een tijdelijke ligplaats met een vaartuig, Terbregse Rechter Rottekade 105b in Rotterdam",
+    "locatie": "Terbregse Rechter Rottekade 105B, 3055XC Rotterdam",
+    "toelichting": "Aanvraag vergunning voor het innemen van een tijdelijke ligplaats met een vaartuig, Terbregse Rechter Rottekade 105b in Rotterdam",
+    "waarom": "Geen aanwijzing voor grondroering gevonden in titel of tekst. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-33800.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-22"
    }
   },
   {
