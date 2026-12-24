@@ -5,6 +5,348 @@
   {
    "type": "Feature",
    "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.024295,
+       52.067181
+      ],
+      [
+       5.02467,
+       52.067081
+      ],
+      [
+       5.024294,
+       52.067184
+      ],
+      [
+       5.024295,
+       52.067181
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "prb-2026-22258",
+    "datum": "2026-12-24",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Provinciaal blad Utrecht",
+    "type": "omgevingsvergunning",
+    "titel": "Ontvangen aanvraag voor een omgevingsvergunning kabel- en leidingenactiviteit - N228 Meerndijk 61 ter hoogte van hm 25,1 in De Meern",
+    "locatie": "N228 Meerndijk 61 ter hoogte van hm 25,1 in De Meern",
+    "toelichting": "N228 Meerndijk 61 ter hoogte van hm 25,1 in De Meern",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/prb-2026-22258.html",
+    "uitgever": "Utrecht",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 13.8,
+    "eerst_gezien": "2026-12-24",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.871486,
+       51.830135
+      ],
+      [
+       4.871459,
+       51.831142
+      ],
+      [
+       4.871391,
+       51.831141
+      ],
+      [
+       4.871384,
+       51.831667
+      ],
+      [
+       4.871357,
+       51.831666
+      ],
+      [
+       4.871148,
+       51.831653
+      ],
+      [
+       4.871186,
+       51.830048
+      ],
+      [
+       4.871486,
+       51.830135
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-34084",
+    "datum": "2026-12-24",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Waterschap Rivierenland",
+    "type": "omgevingsvergunning",
+    "titel": "Waterschap Rivierenland - verlenen omgevingsvergunning voor plaatsen damwand op waterlijn tertiair oppervlakte waterlichaam en het graven van compensatie voor het waterbergingsverlies ter plaatse van Parallelweg 142 te Hardinxveld-Giessendam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "verlenen omgevingsvergunning voor plaatsen damwand op waterlijn tertiair oppervlakte waterlichaam en het graven van compensatie voor het waterbergingsverlies ter plaatse van Parallelweg 142 te Hardinxveld-Giessendam",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-34084.html",
+    "uitgever": "Waterschap Rivierenland",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 42.0,
+    "eerst_gezien": "2026-12-24",
+    "vorm_type": "vlak"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+     {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         4.595001,
+         51.907892
+        ],
+        [
+         4.595608,
+         51.907439
+        ],
+        [
+         4.595637,
+         51.907448
+        ],
+        [
+         4.595949,
+         51.907536
+        ],
+        [
+         4.595949,
+         51.907536
+        ],
+        [
+         4.595953,
+         51.907533
+        ],
+        [
+         4.59538,
+         51.907231
+        ],
+        [
+         4.593968,
+         51.906656
+        ],
+        [
+         4.593008,
+         51.906062
+        ],
+        [
+         4.59282,
+         51.906202
+        ],
+        [
+         4.592772,
+         51.906178
+        ],
+        [
+         4.592919,
+         51.906064
+        ],
+        [
+         4.592514,
+         51.905813
+        ],
+        [
+         4.593312,
+         51.905202
+        ],
+        [
+         4.592506,
+         51.905814
+        ],
+        [
+         4.592507,
+         51.905815
+        ],
+        [
+         4.592664,
+         51.905912
+        ],
+        [
+         4.592911,
+         51.906065
+        ],
+        [
+         4.592763,
+         51.906177
+        ],
+        [
+         4.592818,
+         51.906207
+        ],
+        [
+         4.593007,
+         51.906068
+        ],
+        [
+         4.593963,
+         51.906659
+        ],
+        [
+         4.595375,
+         51.907235
+        ],
+        [
+         4.595928,
+         51.907525
+        ],
+        [
+         4.595605,
+         51.907435
+        ],
+        [
+         4.595604,
+         51.907435
+        ],
+        [
+         4.595304,
+         51.907662
+        ],
+        [
+         4.595001,
+         51.907892
+        ]
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.594943,
+        51.907895
+       ],
+       [
+        4.595304,
+        51.907662
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.595367,
+        51.907622
+       ],
+       [
+        4.595637,
+        51.907448
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.595643,
+        51.907444
+       ],
+       [
+        4.595672,
+        51.907425
+       ],
+       [
+        4.59291,
+        51.90619
+       ],
+       [
+        4.592884,
+        51.90616
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.59288,
+        51.906156
+       ],
+       [
+        4.592848,
+        51.90612
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.592844,
+        51.906116
+       ],
+       [
+        4.592664,
+        51.905912
+       ]
+      ]
+     },
+     {
+      "type": "LineString",
+      "coordinates": [
+       [
+        4.592651,
+        51.905898
+       ],
+       [
+        4.592587,
+        51.905826
+       ],
+       [
+        4.593292,
+        51.905287
+       ]
+      ]
+     }
+    ]
+   },
+   "properties": {
+    "kenmerk": "wsb-2026-34161",
+    "datum": "2026-12-24",
+    "inschatting": "hoog",
+    "relevantie_score": 3,
+    "bron": "Waterschapsblad Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "type": "vergunning voor activiteiten op of in oppervlaktewater",
+    "titel": "Aanvraag vergunning voor het aanbrengen van kabels of leidingen nabij Toepad in Krimpen aan den IJssel",
+    "locatie": "Toepad 2, 2921AZ Krimpen aan den IJssel",
+    "toelichting": "Aanvraag vergunning voor het aanbrengen van kabels of leidingen nabij Toepad in Krimpen aan den IJssel",
+    "waarom": "Graaf-/boorwerk, kabels of leidingen in de grond genoemd. (automatische inschatting)",
+    "ontbreekt": "Exacte tracé/locatie en uitvoeringsdatum.",
+    "url": "https://zoek.officielebekendmakingen.nl/wsb-2026-34161.html",
+    "uitgever": "Hoogheemraadschap van Schieland en de Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-24",
+    "vorm_type": "vlak+lijn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
     "type": "MultiLineString",
     "coordinates": [
      [
