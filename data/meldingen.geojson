@@ -18543,6 +18543,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     4.2662546,
+     51.8907401
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-604877",
+    "datum": "2026-12-24",
+    "inschatting": "laag",
+    "relevantie_score": 1,
+    "bron": "Gemeenteblad Rotterdam",
+    "type": "omgevingsvergunning",
+    "titel": "Aangevraagde omgevingsvergunning, Botlekstraat 15 3197KA Botlek Rotterdam",
+    "locatie": "Gebiedsmarkering",
+    "toelichting": "Aangevraagde omgevingsvergunning, Botlekstraat 15 3197KA Botlek Rotterdam",
+    "waarom": "Omgevingsvergunning/-melding die niet automatisch te duiden is; handmatig nakijken. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-604877.html",
+    "uitgever": "Rotterdam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 13.1,
+    "eerst_gezien": "2026-12-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      4.4830322,
      52.0567208
     ]
@@ -50967,6 +50995,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     4.6208315,
+     51.8949888
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-604528",
+    "datum": "2026-12-24",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Krimpenerwaard",
+    "type": "omgevingsvergunning",
+    "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het legaliseren van het plaatsen van knotwilgen en realisatie dam met duiker op de locatie achter Middelland 22, 2931 AL Krimpen aan de Lek.",
+    "locatie": "Middelland 22 te Krimpen aan de Lek",
+    "toelichting": "Kennisgeving ontvangst aanvraag omgevingsvergunning voor het legaliseren van het plaatsen van knotwilgen en realisatie dam met duiker op de locatie achter Middelland 22, 2931 AL Krimpen aan de Lek.",
+    "waarom": "Legalisatie van iets dat er al staat: geen nieuw grondwerk. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-604528.html",
+    "uitgever": "Krimpenerwaard",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 28.9,
+    "eerst_gezien": "2026-12-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      4.3314364,
      52.0812042
     ]
@@ -51268,6 +51324,34 @@
     "binnen_buffer_100m": true,
     "afstand_tot_asset_m": 46.1,
     "eerst_gezien": "2026-12-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4017787,
+     51.9143073
+    ]
+   },
+   "properties": {
+    "kenmerk": "gmb-2026-609039",
+    "datum": "2026-12-24",
+    "inschatting": "niet relevant",
+    "relevantie_score": 0,
+    "bron": "Gemeenteblad Schiedam",
+    "type": "ander besluit van algemene strekking",
+    "titel": "Besluit verlenging cameratoezicht gemeente Schiedam 2027",
+    "locatie": "Beatrixpark Schiedam",
+    "toelichting": "Besluit verlenging cameratoezicht gemeente Schiedam 2027",
+    "waarom": "Beleid/regelgeving zonder fysieke uitvoering. (automatische inschatting)",
+    "ontbreekt": "",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609039.html",
+    "uitgever": "Schiedam",
+    "binnen_buffer_100m": true,
+    "afstand_tot_asset_m": 0.0,
+    "eerst_gezien": "2026-12-26"
    }
   },
   {
